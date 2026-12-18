@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScholarFinder — Malaysian Scholarship Discovery</title>
+  <meta name="description" content="Search, match and apply for Malaysian scholarships easily, all in one place. Supporting SDG 4: Quality Education." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Global Sticky Header & Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" data-view="home" aria-label="ScholarFinder Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+            <path d="M6 12v5c3 3 9 3 12 0v-5" />
+          </svg>
+        </span>
+        <span class="brand-text">ScholarFinder</span>
+      </a>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home" class="nav-link active" data-view="home">Home</a>
+        <a href="#search" class="nav-link" data-view="search">Scholarships</a>
+        <a href="#matcher" class="nav-link" data-view="matcher">AI Matcher</a>
+        <a href="#saved" class="nav-link" data-view="saved">Saved <span class="nav-badge" id="savedCountBadge" hidden>0</span></a>
+        <a href="#provider" class="nav-link nav-link-subtle" data-view="provider">For Providers</a>
+        <button type="button" class="btn btn-primary nav-login-btn" id="navLoginBtn" data-view="login">Log In</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <!-- VIEW 1: HOME -->
+    <section id="view-home" class="view active" aria-labelledby="home-hero-title">
+      <div class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="eyebrow">Supporting SDG 4 · Quality Education</span>
+            <h1 id="home-hero-title">Find Your Dream Scholarship with ScholarFinder</h1>
+            <p class="hero-subtext">Search, match and apply for scholarships easily, all in one place.</p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary btn-lg" data-view="search">Explore Scholarships</button>
+              <button type="button" class="btn btn-secondary btn-lg" data-view="matcher">Try AI Matcher</button>
+            </div>
+
+            <form class="search-bar hero-search" id="homeSearchForm" role="search" aria-label="Search scholarships">
+              <label for="homeSearchInput" class="sr-only">Search scholarships by name, field or provider</label>
+              <input
+                type="search"
+                id="homeSearchInput"
+                class="search-input"
+                placeholder="Search scholarships by name, field or provider"
+              />
+              <button type="submit" class="btn btn-primary">Search</button>
+            </form>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-card">
+              <span class="hero-card-label">EDUCATION</span>
+              <h2 class="hero-card-title">Your future starts here</h2>
+              <div class="hero-card-graphic" aria-hidden="true">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+              </div>
+              <p class="hero-card-note">Verified opportunities for Malaysian SPM, STPM, Diploma, Degree & Postgraduate students.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Why use ScholarFinder? -->
+      <div class="section container">
+        <div class="section-header">
+          <h2>Why use ScholarFinder?</h2>
+          <p class="text-muted">Built to make scholarship discovery simpler, faster, and more transparent.</p>
+        </div>
+        <div class="grid-3">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+              </svg>
+            </div>
+            <h3>Smart AI Matcher</h3>
+            <p class="text-muted">Get personalised scholarship recommendations based on your CGPA, field of study, state, and income band.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+              </svg>
+            </div>
+            <h3>Save Your Favourites</h3>
+            <p class="text-muted">Bookmark promising scholarships and track upcoming deadlines from one convenient dashboard.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <h3>Trusted Information</h3>
+            <p class="text-muted">Browse structured eligibility requirements, award details, and direct official application links.</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Popular Scholarships -->
+      <div class="section container">
+        <div class="section-header section-header-row">
+          <div>
+            <h2>Popular Scholarships</h2>
+            <p class="text-muted">Top programmes frequently explored by Malaysian students.</p>
+          </div>
+          <button type="button" class="btn btn-secondary" data-view="search">View All</button>
+        </div>
+        <div class="grid-3" id="popularScholarshipsGrid">
+          <!-- Rendered dynamically by main.js -->
+        </div>
+      </div>
+
+      <!-- Provider CTA -->
+      <div class="container section-sm">
+        <div class="cta-banner">
+          <div>
+            <h3>Are you a scholarship provider or organisation?</h3>
+            <p class="text-muted">Submit your scholarship listing to reach thousands of deserving Malaysian students.</p>
+          </div>
+          <button type="button" class="btn btn-primary" data-view="provider">Submit a Scholarship</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: SCHOLARSHIP SEARCH -->
+    <section id="view-search" class="view" aria-labelledby="search-page-title" hidden>
+      <div class="container section">
+        <div class="page-header">
+          <h1 id="search-page-title">Explore Scholarships</h1>
+          <p class="text-muted">Filter by study level, field, provider, or deadline to find the right opportunity.</p>
+        </div>
+
+        <div class="filter-panel">
+          <form class="search-bar" id="searchForm" role="search" aria-label="Filter scholarships">
+            <label for="searchInput" class="sr-only">Search scholarships</label>
+            <input
+              type="search"
+              id="searchInput"
+              class="search-input"
+              placeholder="Search scholarships by name, field or provider"
+            />
+            <button type="submit" class="btn btn-primary">Search</button>
+          </form>
+
+          <div class="filters-grid">
+            <div class="form-group">
+              <label for="filterLevel">Level</label>
+              <select id="filterLevel" class="form-control">
+                <option value="">All Levels</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="filterField">Field</label>
+              <select id="filterField" class="form-control">
+                <option value="">All Fields</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="filterProvider">Provider</label>
+              <select id="filterProvider" class="form-control">
+                <option value="">All Providers</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="filterDeadline">Deadline</label>
+              <select id="filterDeadline" class="form-control">
+                <option value="">Any Deadline</option>
+                <option value="open">Open Only</option>
+                <option value="30">Closing in 30 days</option>
+                <option value="60">Closing in 60 days</option>
+                <option value="closed">Closed</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-meta">
+            <span id="searchResultCount" class="text-muted">Showing 0 scholarships</span>
+            <button type="button" class="btn-link" id="resetFiltersBtn">Reset Filters</button>
+          </div>
+        </div>
+
+        <div class="grid-3" id="searchResultsGrid">
+          <!-- Rendered dynamically by main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: SCHOLARSHIP DETAILS -->
+    <section id="view-details" class="view" aria-labelledby="detailsTitle" hidden>
+      <div class="container section">
+        <button type="button" class="back-link" id="backToSearchBtn">
+          <span aria-hidden="true">&larr;</span> Back to Search
+        </button>
+
+        <article class="details-card" id="detailsContent">
+          <!-- Rendered dynamically by main.js -->
+        </article>
+      </div>
+    </section>
+
+    <!-- VIEW 4: AI MATCHER -->
+    <section id="view-matcher" class="view" aria-labelledby="matcher-title" hidden>
+      <div class="container section">
+        <div class="page-header">
+          <h1 id="matcher-title">AI Scholarship Matcher</h1>
+          <p class="text-muted">Tell us about your academic background and we will match you with relevant scholarships.</p>
+        </div>
+
+        <div class="matcher-grid">
+          <div class="card">
+            <h2 class="card-title">Your Information</h2>
+            <form id="matcherForm" novalidate>
+              <div class="form-group">
+                <label for="matcherCgpa">CGPA / Result</label>
+                <input
+                  type="number"
+                  id="matcherCgpa"
+                  class="form-control"
+                  step="0.01"
+                  min="0"
+                  max="4"
+                  placeholder="e.g. 3.75"
+                  required
+                />
+                <span class="field-hint">Enter your CGPA on a 4.00 scale.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="matcherLevel">Study Level</label>
+                <select id="matcherLevel" class="form-control" required>
+                  <option value="">Select study level</option>
+                  <option value="Pre-University / Foundation">Pre-University / Foundation</option>
+                  <option value="Diploma">Diploma</option>
+                  <option value="Undergraduate">Undergraduate</option>
+                  <option value="Postgraduate">Postgraduate</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="matcherField">Field of Study</label>
+                <select id="matcherField" class="form-control" required>
+                  <option value="">Select field of study</option>
+                  <option value="All Fields">All Fields</option>
+                  <option value="Engineering & Technology">Engineering & Technology</option>
+                  <option value="Computer Science & IT">Computer Science & IT</option>
+                  <option value="Medicine & Health">Medicine & Health</option>
+                  <option value="Business & Economics">Business & Economics</option>
+                  <option value="Science & Mathematics">Science & Mathematics</option>
+                  <option value="Education & Humanities">Education & Humanities</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="matcherState">State</label>
+                <select id="matcherState" class="form-control" required>
+                  <option value="">Select your state</option>
+                  <option value="Johor">Johor</option>
+                  <option value="Kedah">Kedah</option>
+                  <option value="Kelantan">Kelantan</option>
+                  <option value="Melaka">Melaka</option>
+                  <option value="Negeri Sembilan">Negeri Sembilan</option>
+                  <option value="Pahang">Pahang</option>
+                  <option value="Penang">Penang</option>
+                  <option value="Perak">Perak</option>
+                  <option value="Perlis">Perlis</option>
+                  <option value="Sabah">Sabah</option>
+                  <option value="Sarawak">Sarawak</option>
+                  <option value="Selangor">Selangor</option>
+                  <option value="Terengganu">Terengganu</option>
+                  <option value="W.P. Kuala Lumpur">W.P. Kuala Lumpur</option>
+                  <option value="W.P. Labuan">W.P. Labuan</option>
+                  <option value="W.P. Putrajaya">W.P. Putrajaya</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="matcherIncome">Household Income Band</label>
+                <select id="matcherIncome" class="form-control" required>
+                  <option value="">Select income band</option>
+                  <option value="B40">B40 (Below RM5,250)</option>
+                  <option value="M40">M40 (RM5,250 – RM11,819)</option>
+                  <option value="T20">T20 (RM11,820 and above)</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">Find My Matches</button>
+            </form>
+          </div>
+
+          <div class="panel-blue" id="matcherResultsPanel">
+            <h2 class="card-title">Your Matches</h2>
+            <div id="matcherResultsContent" class="empty-state">
+              <div class="empty-icon" aria-hidden="true">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="M21 21l-4.35-4.35" />
+                </svg>
+              </div>
+              <h3>Ready to find your matches</h3>
+              <p class="text-muted">Fill in your academic details on the left and click <strong>Find My Matches</strong> to view ranked scholarship recommendations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 5: SAVED SCHOLARSHIPS -->
+    <section id="view-saved" class="view" aria-labelledby="saved-title" hidden>
+      <div class="container section">
+        <div class="page-header">
+          <h1 id="saved-title">My Saved Scholarships</h1>
+          <p class="text-muted">Keep track of the scholarships you have bookmarked for later.</p>
+        </div>
+        <div id="savedScholarshipsContainer">
+          <!-- Rendered dynamically by main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 6: PROVIDER SUBMISSION -->
+    <section id="view-provider" class="view" aria-labelledby="provider-title" hidden>
+      <div class="container section">
+        <div class="page-header center-header">
+          <h1 id="provider-title">Submit a Scholarship</h1>
+          <p class="text-muted">Share your scholarship opportunity with Malaysian students. All submissions are reviewed before publishing.</p>
+        </div>
+
+        <div class="card form-card">
+          <h2 class="card-title">Organisation Information</h2>
+          <div id="providerSuccessBanner" class="alert alert-success" role="status" hidden>
+            <strong>Thank you!</strong> Your scholarship submission has been received for review. Our team will contact you via email shortly.
+          </div>
+
+          <form id="providerForm" novalidate>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="orgName">Organisation Name <span class="required">*</span></label>
+                <input type="text" id="orgName" class="form-control" placeholder="e.g. Yayasan Pendidikan Malaysia" required />
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Contact Email <span class="required">*</span></label>
+                <input type="email" id="contactEmail" class="form-control" placeholder="scholarships@example.org.my" required />
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="scholarshipTitle">Scholarship Title <span class="required">*</span></label>
+                <input type="text" id="scholarshipTitle" class="form-control" placeholder="e.g. Excellence Undergraduate Award 2027" required />
+              </div>
+              <div class="form-group">
+                <label for="applicationDeadline">Application Deadline <span class="required">*</span></label>
+                <input type="date" id="applicationDeadline" class="form-control" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="scholarshipDescription">Scholarship Description <span class="required">*</span></label>
+              <textarea
+                id="scholarshipDescription"
+                class="form-control"
+                rows="5"
+                placeholder="Include eligibility criteria, award amount, and how students should apply..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="supportingLink">Supporting Link <span class="text-muted">(Optional)</span></label>
+              <input type="url" id="supportingLink" class="form-control" placeholder="https://example.org.my/scholarship" />
+            </div>
+
+            <div id="providerErrorBanner" class="alert alert-error" role="alert" hidden></div>
+
+            <button type="submit" class="btn btn-primary btn-lg">Submit for Review</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 7: LOGIN -->
+    <section id="view-login" class="view" aria-labelledby="login-title" hidden>
+      <div class="container section login-section">
+        <div class="card login-card">
+          <div class="sf-badge" aria-hidden="true">SF</div>
+          <h1 id="login-title" class="login-title">Welcome Back!</h1>
+          <p class="text-muted login-subtitle">Log in to access your saved scholarships and personalised matches.</p>
+
+          <div id="loginAlert" class="alert alert-error" role="alert" hidden></div>
+
+          <form id="loginForm" novalidate>
+            <div class="form-group">
+              <label for="loginEmail">Email Address</label>
+              <input type="email" id="loginEmail" class="form-control" placeholder="you@student.edu.my" required />
+            </div>
+
+            <div class="form-group">
+              <label for="loginPassword">Password</label>
+              <input type="password" id="loginPassword" class="form-control" placeholder="Enter your password" required />
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Log In</button>
+          </form>
+
+          <p class="login-footer text-muted">
+            Don't have an account? <a href="#login" class="text-link" id="signupLink">Sign Up</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">ScholarFinder</strong>
+        <p class="text-muted">Empowering Malaysian students through accessible scholarship information. Supporting SDG 4: Quality Education.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home" data-view="home">Home</a>
+        <a href="#search" data-view="search">Scholarships</a>
+        <a href="#matcher" data-view="matcher">AI Matcher</a>
+        <a href="#saved" data-view="saved">Saved</a>
+        <a href="#provider" data-view="provider">For Providers</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
