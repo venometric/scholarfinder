@@ -10,7 +10,8 @@
 ## 2. Prompt Iterations
 | # | Date | Issue/Goal | Prompt used | Result | Screenshot |
 |---|------|-----------|-------------|--------|-----------|
-|<img width="712" height="253" alt="image" src="https://github.com/user-attachments/assets/b8c9433d-a77d-4989-9e81-e206e543d3a5" />|
+|1|19 Dec 2026|Creating canvas|Create a single-page website called ScholarFinder, a Malaysian scholarship search site. Include a navbar (Home, Scholarships, AI Matcher, Saved), a hero section with a search bar, and 3 sample scholarship cards. Use blue and white colours. Output separate index.html, styles.css and main.js files.|Success|<img width="736" height="325" alt="image" src="https://github.com/user-attachments/assets/7a2b4c22-362e-4b71-b2e1-2b25aa0cc27b" />|
+
 
 
 ## 3. Debugging Narratives
