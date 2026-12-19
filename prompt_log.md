@@ -102,7 +102,7 @@
 - **Cause:** That text came from Fadila's placeholder wireframe and the data has no award field, so Gemini kept it as static text.
 - **Prompt/fix that solved it:** Replaced the box with the provider name taken from the data.
 
-### Bug 1 – [Prompt 5]
+### Bug 3 – [Prompt 5]
 - **Problem:** After the matcher prompt, the Home and Scholarships lists stopped rendering.
 - **Cause:** Gemini regenerated main.js and left out previously working functions and the init call.
 - **Prompt/fix that solved it:** A follow-up prompt asked it to restore those functions and pass the matcher profile in the save toggle.
