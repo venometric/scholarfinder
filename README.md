@@ -16,7 +16,7 @@ A Malaysian scholarship search website with an AI scholarship matcher.
 - `styles.css` – custom styles
 - `main.js` – search, filters, saved list, AI matcher
 - `data/scholarships.json` – the 15 scholarship entries
-- `docs/prompt_log.md` – AI prompting and vibe coding log (report Section 4)
+- `prompt_log.md` – AI prompting and vibe coding log (report Section 4)
 
 ## Live site
 [(GitHub Pages deployment link)](https://venometric.github.io/scholarfinder/)
