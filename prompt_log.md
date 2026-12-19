@@ -95,7 +95,7 @@
 - **Cause:** Canvas defaults to a single-file preview, and "output separate files" was only one line in a long prompt.
 - **Prompt/fix that solved it:** A follow-up prompt asked for the split as its own step and said not to change the design or behaviour.
 
-### Bug 1 – [Prompt 4]
+### Bug 2 – [Prompt 4]
 - **Problem:** The details view displayed "Full / Partial" award text for all scholarships.
 - **Cause:** That text came from Fadila's placeholder wireframe and the data has no award field, so Gemini kept it as static text.
 - **Prompt/fix that solved it:** Replaced the box with the provider name taken from the data.
