@@ -9,7 +9,7 @@
 
 ## 2. Prompt Iterations
 | # | Date | Issue/Goal | Prompt used | Result | Screenshot |
-|---|------|-----------|-------------|--------|<img width="727" height="256" alt="image" src="https://github.com/user-attachments/assets/cc321c75-dbf9-4849-9a35-49e507ac66d2" />
+|---|------|-----------|-------------|--------|-----------|
 |
 
 ## 3. Debugging Narratives
