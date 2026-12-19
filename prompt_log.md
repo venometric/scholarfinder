@@ -23,10 +23,10 @@
 
 
 ## 3. Debugging Narratives
-### Bug 1 – [title]
-- **Problem:**
-- **Cause:**
-- **Prompt/fix that solved it:**
+### Bug 1 – [Prompt I1]
+- **Problem:** Gemini left the data array empty, and I filled it manually.
+- **Cause:** It had invented its own data in M1, which is why the real JSON was pasted.
+- **Prompt/fix that solved it:** Postgraduate level tagging bug: Yayasan Sabah was missed, and it was fixed in the data.
 
 ## 4. Code Architecture
 - index.html:
