@@ -10,6 +10,14 @@
 **Result:** (what was generated)
 **Screenshot:** (filename)
 
+### Prompt M1 – [19 Dec 2026]
+**Tool:** Gemini Canvas
+**Prompt (copy-paste exactly):**
+> Create a single-page website called ScholarFinder, a Malaysian scholarship search site. Include a navbar (Home, Scholarships, AI Matcher, Saved), a hero section with a search bar, and 3 sample scholarship cards. Use blue and white colours. Output separate index.html, styles.css and main.js files.
+
+**Result:** (what was generated)
+**Screenshot:** (filename)
+
 ## 2. Prompt Iterations
 | # | Date | Issue / Goal | Prompt used | Result | Screenshot |
 |---|------|-------------|-------------|--------|-----------|
@@ -18,6 +26,11 @@
 ## 3. Debugging Narratives
 ### Bug 1 – [Prompt #]
 - **Problem:**
+- **Cause:**
+- **Prompt/fix that solved it:**
+
+### Bug 1 – [Prompt M1]
+- **Problem:** One 
 - **Cause:**
 - **Prompt/fix that solved it:**
 
