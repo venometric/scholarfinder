@@ -341,7 +341,7 @@ let savedIds = loadSavedIds();
 
 /**
  * Loads saved scholarship IDs from localStorage safely inside try/catch.
- * @returns {string[]} Array of saved scholarship IDs.
+ * @returns {number[]} Array of saved scholarship IDs.
  */
 function loadSavedIds() {
     try {
@@ -376,7 +376,7 @@ function updateSavedBadges() {
 
 /**
  * Toggles the saved state of a scholarship by its ID and re-renders relevant UI.
- * @param {string} id - Scholarship identifier.
+ * @param {number} id - Scholarship identifier.
  */
 function toggleSaveScholarship(id) {
     if (savedIds.includes(id)) {
@@ -562,7 +562,7 @@ function clearAllFilters() {
 
 /**
  * Opens the Details view for a specific scholarship ID.
- * @param {string} id - Scholarship identifier.
+ * @param {number} id - Scholarship identifier.
  */
 function openDetails(id) {
     currentDetailsId = id;
@@ -572,7 +572,7 @@ function openDetails(id) {
 
 /**
  * Populates the Scholarship Details view with data for the given scholarship ID.
- * @param {string} id - Scholarship identifier.
+ * @param {number} id - Scholarship identifier.
  */
 function renderDetailsView(id) {
     const scholarship = scholarships.find((s) => s.id === id) || scholarships[0];
