@@ -22,12 +22,12 @@
 **Tool:** Gemini Canvas
 **Prompt (copy-paste exactly):**
 > You are a front-end developer. Build the first version of a website called ScholarFinder, a Malaysian scholarship search platform for students (Education driver, SDG 4 Quality Education). I have attached 7 wireframes in this order: 1 Home, 2 Scholarship Search, 3 Scholarship Details, 4 AI Matcher, 5 Saved Scholarships, 6 Provider Submission, 7 Login. Follow them closely for layout, spacing, wording and hierarchy.
-
-OUTPUT FORMAT
-- Output exactly three separate files, each in its own code block labelled with its filename: index.html, styles.css, main.js.
-- index.html links styles.css and main.js. Plain HTML, CSS and vanilla JavaScript only. No Tailwind, Bootstrap or other frameworks. The only external resource allowed is the Inter font from Google Fonts.
-- Use CSS Grid and Flexbox for layout, CSS variables for the design tokens, semantic HTML, and comments in the JS explaining each function.
-
+>
+>OUTPUT FORMAT
+>- Output exactly three separate files, each in its own code block labelled with its filename: index.html, styles.css, main.js.
+>- index.html links styles.css and main.js. Plain HTML, CSS and vanilla JavaScript only. No Tailwind, Bootstrap or other frameworks. The only external resource allowed is the Inter font from Google Fonts.
+>- Use CSS Grid and Flexbox for layout, CSS variables for the design tokens, semantic HTML, and comments in the JS explaining each function.
+>
 DESIGN TOKENS (put these in :root in styles.css)
 --primary: #1E3A8A (navy: buttons, headings, active nav, logo)
 --primary-hover: #1E40AF
@@ -73,7 +73,7 @@ Do not add any features, pages or text that are not in the wireframes or this br
 
 **Result:** Generated three files.
 **Screenshot:** <img width="1074" height="670" alt="image" src="https://github.com/user-attachments/assets/d1a78ee3-0562-4dc6-9e5a-c8a66e9471d7" />
----
+
 ## 2. Prompt Iterations
 | # | Date | Issue / Goal | Prompt used | Result | Screenshot |
 |---|------|-------------|-------------|--------|-----------|
