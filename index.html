@@ -216,8 +216,8 @@
                         <span id="details-deadline" class="meta-value">-</span>
                     </div>
                     <div class="card meta-box">
-                        <span class="meta-label">Award</span>
-                        <span id="details-award" class="meta-value">Full / Partial</span>
+                        <span class="meta-label">Provider</span>
+                        <span id="details-provider-box" class="meta-value">-</span>
                     </div>
                     <div class="card meta-box">
                         <span class="meta-label">Study level</span>
@@ -248,6 +248,7 @@
                 <div class="page-header">
                     <h1 id="matcher-heading" class="page-title">AI Scholarship Matcher</h1>
                     <p class="page-subtitle">Enter your details to discover scholarships that may fit your profile.</p>
+                    <p class="matcher-caption">Rule-based AI Matcher (simulated)</p>
                 </div>
 
                 <div class="matcher-layout">
@@ -262,32 +263,24 @@
                                 <label for="matcher-level" class="form-label">Study Level *</label>
                                 <select id="matcher-level" class="form-control" required>
                                     <option value="">Select level</option>
+                                    <option value="Certificate">Certificate</option>
+                                    <option value="Diploma">Diploma</option>
                                     <option value="Undergraduate">Undergraduate</option>
                                     <option value="Postgraduate">Postgraduate</option>
+                                    <option value="Master's">Master's</option>
+                                    <option value="PhD">PhD</option>
                                 </select>
                             </div>
                             <div class="form-group">
                                 <label for="matcher-field" class="form-label">Field of Study *</label>
                                 <select id="matcher-field" class="form-control" required>
                                     <option value="">Select field</option>
-                                    <option value="Engineering">Engineering</option>
-                                    <option value="Science">Science</option>
-                                    <option value="Business">Business</option>
-                                    <option value="All Fields">All Fields</option>
                                 </select>
                             </div>
                             <div class="form-group">
                                 <label for="matcher-state" class="form-label">State *</label>
                                 <select id="matcher-state" class="form-control" required>
                                     <option value="">Select state</option>
-                                    <option value="Sabah">Sabah</option>
-                                    <option value="Sarawak">Sarawak</option>
-                                    <option value="Labuan">Labuan</option>
-                                    <option value="Kuala Lumpur">Kuala Lumpur</option>
-                                    <option value="Selangor">Selangor</option>
-                                    <option value="Penang">Penang</option>
-                                    <option value="Johor">Johor</option>
-                                    <option value="Other">Other</option>
                                 </select>
                             </div>
                             <div class="form-group">
@@ -302,13 +295,18 @@
                         </div>
 
                         <p id="matcher-error" class="form-message form-error" role="alert" hidden></p>
-                        <button type="submit" class="btn btn-primary btn-full">Find My Matches</button>
+                        <button type="submit" id="matcher-submit-btn" class="btn btn-primary btn-full">Find My Matches</button>
                     </form>
 
                     <aside class="matches-panel" aria-live="polite">
                         <h2 class="card-section-title">Your Matches</h2>
                         <p id="matches-status" class="matches-status">Potential matches will appear here</p>
                         <div id="matches-results" class="matches-list"></div>
+                        <details id="matches-json-details" class="matches-json" hidden>
+                            <summary class="matches-json-summary">View JSON result</summary>
+                            <pre id="matches-json-output" class="matches-json-pre"></pre>
+                        </details>
+                        <p class="matcher-panel-note">Rule-based matching using our scholarship data</p>
                     </aside>
                 </div>
             </div>
