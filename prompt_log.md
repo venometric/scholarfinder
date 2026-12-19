@@ -23,8 +23,7 @@
 ## 2. Prompt Iterations
 | # | Date | Issue / Goal | Prompt used | Result | Screenshot |
 |---|------|-------------|-------------|--------|-----------|
-| 1 | 19 Dec 2026 | Canvas returned one file | Split the current page into three separate files: index.html, styles.css and main.js. Move all inline CSS from the <style> tag into styles.css and all inline JavaScript from the <script> tag into main.js. Link them from index.html with <link rel="stylesheet" href="styles.css"> and <script src="main.js"></script> placed before </body>. Do not change the design, text, layout or behaviour. Output each file in its own code block labelled with its filename. | Success | <img width="1089" height="640" alt="image" src="https://github.com/user-attachments/assets/6b609b7e-6a8a-482d-95b8-cab7b4e2a0f6" />
- |
+| 1 | 19 Dec 2026 | Canvas returned one file | Split the current page into three separate files: index.html, styles.css and main.js. Move all inline CSS from the <style> tag into styles.css and all inline JavaScript from the <script> tag into main.js. Link them from index.html with <link rel="stylesheet" href="styles.css"> and <script src="main.js"></script> placed before </body>. Do not change the design, text, layout or behaviour. Output each file in its own code block labelled with its filename. | Success | <img width="1089" height="640" alt="image" src="https://github.com/user-attachments/assets/6b609b7e-6a8a-482d-95b8-cab7b4e2a0f6" />|
 
 ## 3. Debugging Narratives
 ### Bug 1 – [Prompt #]
