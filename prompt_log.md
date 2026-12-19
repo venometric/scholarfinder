@@ -18,8 +18,62 @@
 **Result:** ScholarFinder Wwebsite
 **Screenshot:** <img width="1084" height="228" alt="image" src="https://github.com/user-attachments/assets/72b48775-e8e2-406f-9bd3-47c0afc816fb" />
 
+### Prompt M2 – [19 Dec 2026]
+**Tool:** Gemini Canvas
+**Prompt (copy-paste exactly):**
+> You are a front-end developer. Build the first version of a website called ScholarFinder, a Malaysian scholarship search platform for students (Education driver, SDG 4 Quality Education). I have attached 7 wireframes in this order: 1 Home, 2 Scholarship Search, 3 Scholarship Details, 4 AI Matcher, 5 Saved Scholarships, 6 Provider Submission, 7 Login. Follow them closely for layout, spacing, wording and hierarchy.
 
+OUTPUT FORMAT
+- Output exactly three separate files, each in its own code block labelled with its filename: index.html, styles.css, main.js.
+- index.html links styles.css and main.js. Plain HTML, CSS and vanilla JavaScript only. No Tailwind, Bootstrap or other frameworks. The only external resource allowed is the Inter font from Google Fonts.
+- Use CSS Grid and Flexbox for layout, CSS variables for the design tokens, semantic HTML, and comments in the JS explaining each function.
 
+DESIGN TOKENS (put these in :root in styles.css)
+--primary: #1E3A8A (navy: buttons, headings, active nav, logo)
+--primary-hover: #1E40AF
+--bg: #F8FAFC (page background)
+--surface: #FFFFFF (cards, navbar, forms)
+--hero-bg: #EFF6FF (light blue panels)
+--accent-panel: #DBEAFE (hero illustration box, image placeholders)
+--text: #0F172A, --text-muted: #64748B, --border: #E2E8F0
+Font: Inter. Headings bold in --primary. Cards: white, 1px --border, 12px radius, subtle shadow. Buttons: --primary background, white text, 10px radius. Secondary buttons: white with a --primary border.
+
+NAVIGATION ARCHITECTURE
+- Single page, 7 views inside index.html shown one at a time with JavaScript hash routing: #home, #scholarships, #details, #ai-matcher, #saved, #provider, #login. Hide all other views.
+- Sticky top navbar on every view: logo (graduation-cap icon + "ScholarFinder") on the left, links Home, Scholarships, AI Matcher, Saved in the centre, and a "Log In" button on the right that opens #login. Highlight the active link in bold --primary.
+- Add a footer with a link "For Scholarship Providers" that opens #provider.
+- Below 768px the navbar collapses into a hamburger menu.
+
+VIEWS
+1. Home: hero panel with the heading "Find Your Dream Scholarship with ScholarFinder", the text "Search, match and apply for scholarships easily, all in one place.", an "Explore Scholarships" button, and a rounded box on the right reading "EDUCATION / Your future starts here". A search bar (placeholder "Search scholarships by name, field or provider") with a Search button overlaps the bottom of the hero. Then "Why use ScholarFinder?" with 3 cards (Smart AI Matcher, Save Your Favourites, Trusted Information), then "Popular Scholarships" with 3 cards.
+2. Scholarship Search: title "Scholarship Search", search bar, four dropdown filters (Level, Field, Provider, Deadline), a result count, a "Clear filters" button, and a list of result rows. Each row has an image placeholder, name, provider, deadline text, a "View Details" button and a save (bookmark) button.
+3. Scholarship Details: "Back to Search" link, a cover-image placeholder box, the scholarship title, the provider, three info boxes (Deadline, Award, Study level), "About This Scholarship", an "Eligibility" checklist, and two buttons: "Apply Now" (opens the official link in a new tab) and "Save Scholarship". Fill this view from the scholarship the user clicked.
+4. AI Matcher: title "AI Scholarship Matcher", a form card "Your Information" with CGPA / Result (number), Study Level, Field of Study, State, Income Band (dropdowns) and a full-width "Find My Matches" button, next to a "Your Matches" panel that shows "Potential matches will appear here" until the form is submitted. Build the form, the validation and the empty and results states of the panel, and create an empty function matchScholarships(profile) in main.js with a TODO comment. Do NOT invent any matching logic yet.
+5. Saved Scholarships: title "My Saved Scholarships", the same row design as Search for saved items, and an empty state ("You have no saved scholarships yet") with a button to Scholarships.
+6. Provider Submission: title "Provider Submission", a form card with Organisation Name*, Contact Email*, Scholarship Title*, Application Deadline* (date), Scholarship Description* (textarea), Supporting document / official link (optional), and a "Submit for Review" button. Validate required fields and show an inline success message on submit. No backend.
+7. Login: a centred card with a logo box "SF", "Welcome Back!", Email Address, Password, a "Log In" button and a "Don't have an account? Sign Up" link. Validate the fields and show a success message. No backend.
+
+DATA
+- In main.js define const scholarships = [ ... ] with exactly 3 PLACEHOLDER objects taken from the wireframe (UMS Scholarship, MARA Scholarship, JPA Scholarship). Put a comment above the array: "PLACEHOLDER DATA – will be replaced with the real scholarships.json". Use this schema: { id, name, provider, levelText, fieldText, eligibility, deadline, link, levels: [], fields: [] }.
+- Render every list and card from this array, never hard-coded in the HTML. Do not add other scholarships.
+
+BEHAVIOUR (main.js)
+- Search plus the Level, Field, Provider and Deadline filters work together; update the result count live; "Clear filters" resets everything.
+- Save / unsave scholarships, shown on the Saved view and as a count badge on the "Saved" nav link. Persist in localStorage inside try/catch.
+- Clicking a "View Details" button opens the Details view for that scholarship.
+- The Home search bar and "Explore Scholarships" send the user to #scholarships (with the typed query applied).
+
+RESPONSIVE
+- Breakpoints: 1024px (tablet) and 768px (mobile). Cards and forms stack to one column on mobile; filters wrap; buttons are at least 44px tall; the layout must never scroll sideways.
+
+ACCESSIBILITY
+- Labels on every input, visible focus outlines, alt or aria-label text on icons, colour contrast of at least 4.5:1.
+
+Do not add any features, pages or text that are not in the wireframes or this brief. After the code, add a short list of anything you could not match to the wireframes.
+
+**Result:** Generated three files.
+**Screenshot:** <img width="1074" height="670" alt="image" src="https://github.com/user-attachments/assets/d1a78ee3-0562-4dc6-9e5a-c8a66e9471d7" />
+---
 ## 2. Prompt Iterations
 | # | Date | Issue / Goal | Prompt used | Result | Screenshot |
 |---|------|-------------|-------------|--------|-----------|
