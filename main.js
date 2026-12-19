@@ -1,700 +1,666 @@
-/* ==========================================================================
-   ScholarFinder Data Layer
-   Replace the objects below with real scholarship data when ready.
-   ========================================================================== */
-const SCHOLARSHIPS = [
-  {
-    id: 'ums-scholarship',
-    name: 'UMS Scholarship',
-    provider: 'Universiti Malaysia Sabah',
-    level: 'Undergraduate',
-    field: 'Science & Mathematics',
-    award: 'Full tuition fee waiver + RM600/month living allowance',
-    description:
-      'Offered to high-achieving Malaysian students enrolling in full-time undergraduate programmes at Universiti Malaysia Sabah who demonstrate strong academic merit and active co-curricular involvement.',
-    eligibility: [
-      'Malaysian citizen aged 21 years and below upon application',
-      'Minimum CGPA of 3.50 in STPM, Matriculation, or Foundation',
-      'Active participation in co-curricular or community leadership activities',
-      'Not currently receiving any other financial aid or scholarship'
-    ],
-    deadline: '2027-02-28',
-    link: 'https://www.ums.edu.my/'
-  },
-  {
-    id: 'mara-scholarship',
-    name: 'MARA Scholarship',
-    provider: 'Majlis Amanah Rakyat (MARA)',
-    level: 'Undergraduate',
-    field: 'Engineering & Technology',
-    award: 'Tuition fees, living allowance, and flight ticket (if applicable)',
-    description:
-      'A convertible study loan and scholarship programme supporting talented Bumiputera students pursuing strategic fields such as engineering, technology, and professional studies at local and overseas institutions.',
-    eligibility: [
-      'Malaysian Bumiputera citizen with strong academic standing',
-      'Minimum 6A in SPM or CGPA 3.50 at pre-university level',
-      'Household income within MARA priority bands',
-      'Passed the MARA online assessment and interview'
-    ],
-    deadline: '2027-01-25',
-    link: 'https://www.mara.gov.my/'
-  },
-  {
-    id: 'jpa-scholarship',
-    name: 'JPA Scholarship',
-    provider: 'Jabatan Perkhidmatan Awam',
-    level: 'Pre-University / Foundation',
-    field: 'All Fields',
-    award: 'Full sponsorship covering tuition, books, and monthly stipend',
-    description:
-      'The Public Service Department (JPA) sponsors outstanding Malaysian students to pursue pre-university and degree programmes locally and internationally across critical national development fields.',
-    eligibility: [
-      'Malaysian citizen in good physical and mental health',
-      'Minimum 9A+ in SPM (for PIDN / Program Penajaan Nasional)',
-      'Strong leadership potential and communication skills',
-      'Willing to serve in Malaysia upon graduation if bonded'
-    ],
-    deadline: '2027-03-15',
-    link: 'https://esilav2.jpa.gov.my/'
-  },
-  {
-    id: 'petronas-esp',
-    name: 'PETRONAS Education Sponsorship',
-    provider: 'PETRONAS',
-    level: 'Undergraduate',
-    field: 'Engineering & Technology',
-    award: 'Full tuition, laptop grant, living allowance, and internship pathway',
-    description:
-      'Supports exceptional students in engineering, geosciences, computer science, and related disciplines, preparing future leaders for the energy and technology sectors.',
-    eligibility: [
-      'Malaysian citizen with outstanding SPM or pre-university results',
-      'Minimum CGPA of 3.50 or equivalent',
-      'Demonstrated leadership in school or community programmes',
-      'Strong command of English and Bahasa Melayu'
-    ],
-    deadline: '2027-04-10',
-    link: 'https://educationsponsorship.petronas.com.my/'
-  },
-  {
-    id: 'yayasan-khazanah',
-    name: 'Khazanah Global Scholarship',
-    provider: 'Yayasan Khazanah',
-    level: 'Postgraduate',
-    field: 'Business & Economics',
-    award: 'Full tuition fees, living expenses, and annual return flights',
-    description:
-      'A prestigious award aimed at nurturing high-calibre Malaysians to pursue postgraduate studies at top-ranked universities worldwide.',
-    eligibility: [
-      'Malaysian citizen with a strong academic record (First Class or CGPA 3.70+)',
-      'Offer of admission from a recognised top global university',
-      'Clear leadership track record and passion for nation-building',
-      'Proficiency in written and spoken English'
-    ],
-    deadline: '2026-12-01',
-    link: 'https://www.yayasankhazanah.com.my/'
-  },
-  {
-    id: 'moe-mybrain',
-    name: 'MyBrain Postgraduate Award',
-    provider: 'Ministry of Higher Education',
-    level: 'Postgraduate',
-    field: 'Computer Science & IT',
-    award: 'Up to RM24,000 tuition assistance for Master’s or PhD',
-    description:
-      'An initiative supporting Malaysians pursuing postgraduate research in STEM, AI, digital technology, and innovation to build a knowledge-based economy.',
-    eligibility: [
-      'Malaysian citizen enrolled full-time or part-time in a local university',
-      'Minimum CGPA of 3.00 at undergraduate level',
-      'No existing full scholarship from other government agencies',
-      'Research proposal aligned with national priority areas'
-    ],
-    deadline: '2027-01-05',
-    link: 'https://biasiswa.mohe.gov.my/'
-  }
+// ============================================================
+// SCHOLARSHIP DATA
+// Replace this array with your real scholarship records using
+// the exact schema below:
+// {
+//   id, name, provider, levelText, fieldText,
+//   eligibility, deadline, link, levels: [], fields: []
+// }
+// ============================================================
+const scholarships = [
+    {
+        "id": 1,
+        "name": "Biasiswa Jabatan Perkhidmatan Awam (JPA)",
+        "provider": "Public Service Department (JPA)",
+        "levels": [
+            "Undergraduate"
+        ],
+        "levelText": "Undergraduate / Degree",
+        "fields": [
+            "Any"
+        ],
+        "fieldText": "Various fields, depending on sponsorship programme.",
+        "eligibility": "Malaysian citizens who meet the academic and programme-specific requirements.",
+        "deadline": "Varies by programme and application intake.",
+        "deadlineDate": null,
+        "link": "https://penajaan.jpa.gov.my/index.php/program-pelajar",
+        "bumiputeraOnly": false,
+        "sabahOnly": false,
+        "incomeConsidered": false
+    },
+    {
+        "id": 2,
+        "name": "MARA Education Sponsorship",
+        "provider": "Majlis Amanah Rakyat (MARA)",
+        "levels": [
+            "Diploma",
+            "Undergraduate",
+            "Postgraduate"
+        ],
+        "levelText": "Diploma / Undergraduate / Postgraduate",
+        "fields": [
+            "Any"
+        ],
+        "fieldText": "Various approved fields of study.",
+        "eligibility": "Eligible Bumiputera students who meet MARA's academic and sponsorship requirements.",
+        "deadline": "Depends on the sponsorship programme.",
+        "deadlineDate": null,
+        "link": "https://www.mara.gov.my",
+        "bumiputeraOnly": true,
+        "sabahOnly": false,
+        "incomeConsidered": false
+    },
+    {
+        "id": 3,
+        "name": "Bank Negara Malaysia Scholarship (Kijang Scholarship)",
+        "provider": "Bank Negara Malaysia (BNM)",
+        "levels": [
+            "Undergraduate"
+        ],
+        "levelText": "Undergraduate / Degree",
+        "fields": [
+            "Economics",
+            "Accounting",
+            "Finance",
+            "Law",
+            "Data Science"
+        ],
+        "fieldText": "Economics, Accounting, Finance, Law, Data Science and related disciplines.",
+        "eligibility": "Malaysian citizens with excellent academic results, leadership qualities and extracurricular achievements. Specific academic requirements apply.",
+        "deadline": "Annual application period; check the official portal.",
+        "deadlineDate": null,
+        "link": "https://www.bnm.gov.my/scholarships",
+        "bumiputeraOnly": false,
+        "sabahOnly": false,
+        "incomeConsidered": false
+    },
+    {
+        "id": 4,
+        "name": "Biasiswa Kerajaan Negeri Sabah (BKNS)",
+        "provider": "Sabah State Government",
+        "levels": [
+            "Diploma",
+            "Undergraduate",
+            "Postgraduate"
+        ],
+        "levelText": "Diploma / Undergraduate / Postgraduate",
+        "fields": [
+            "Any"
+        ],
+        "fieldText": "Various approved fields.",
+        "eligibility": "Malaysian citizens with at least one parent who is a Malaysian citizen originating from and residing in Sabah; additional academic requirements apply.",
+        "deadline": "Varies by application series.",
+        "deadlineDate": null,
+        "link": "https://ptps.sabah.gov.my/",
+        "bumiputeraOnly": false,
+        "sabahOnly": true,
+        "incomeConsidered": false
+    },
+    {
+        "id": 5,
+        "name": "Yayasan Sabah Higher Education Scholarship",
+        "provider": "Yayasan Sabah Group",
+        "levels": [
+            "Certificate",
+            "Diploma",
+            "Undergraduate",
+            "Postgraduate",
+            "Master's",
+            "PhD"
+        ],
+        "levelText": "Certificate / Diploma / Undergraduate / Master's / PhD",
+        "fields": [
+            "Any"
+        ],
+        "fieldText": "Various fields of study.",
+        "eligibility": "Eligible students who fulfil Yayasan Sabah's sponsorship and academic requirements.",
+        "deadline": "Varies by intake.",
+        "deadlineDate": null,
+        "link": "https://ptps.sabah.gov.my/landing/scholarship.php",
+        "bumiputeraOnly": false,
+        "sabahOnly": false,
+        "incomeConsidered": false
+    },
+    {
+        "id": 6,
+        "name": "PETRONAS Education Sponsorship Programme",
+        "provider": "PETRONAS",
+        "levels": [
+            "Undergraduate"
+        ],
+        "levelText": "Undergraduate / Degree",
+        "fields": [
+            "Engineering",
+            "Science",
+            "Technology"
+        ],
+        "fieldText": "Engineering, Science, Technology and other approved disciplines.",
+        "eligibility": "Malaysian students who meet PETRONAS academic, leadership and programme requirements.",
+        "deadline": "Announced during the annual application period.",
+        "deadlineDate": null,
+        "link": "https://www.petronas.com/",
+        "bumiputeraOnly": false,
+        "sabahOnly": false,
+        "incomeConsidered": false
+    },
+    {
+        "id": 7,
+        "name": "Yayasan Khazanah Scholarship",
+        "provider": "Yayasan Khazanah",
+        "levels": [
+            "Undergraduate",
+            "Postgraduate"
+        ],
+        "levelText": "Undergraduate / Postgraduate",
+        "fields": [
+            "Any"
+        ],
+        "fieldText": "Various approved disciplines.",
+        "eligibility": "High-achieving students with strong academic performance and leadership potential.",
+        "deadline": "Depends on scholarship programme and intake.",
+        "deadlineDate": null,
+        "link": "https://www.yayasankhazanah.org.my/",
+        "bumiputeraOnly": false,
+        "sabahOnly": false,
+        "incomeConsidered": false
+    },
+    {
+        "id": 8,
+        "name": "Yayasan Tenaga Nasional Scholarship",
+        "provider": "Yayasan Tenaga Nasional (YTN)",
+        "levels": [
+            "Undergraduate"
+        ],
+        "levelText": "Undergraduate / Degree",
+        "fields": [
+            "Engineering",
+            "Technology",
+            "Business"
+        ],
+        "fieldText": "Engineering, Technology, Business and other approved fields.",
+        "eligibility": "Malaysian students who fulfil the academic and sponsorship criteria.",
+        "deadline": "Check the official application announcement.",
+        "deadlineDate": null,
+        "link": "https://www.yayasantnb.com.my/",
+        "bumiputeraOnly": false,
+        "sabahOnly": false,
+        "incomeConsidered": false
+    },
+    {
+        "id": 9,
+        "name": "Yayasan Telekom Malaysia Scholarship",
+        "provider": "Yayasan Telekom Malaysia (YTM)",
+        "levels": [
+            "Undergraduate"
+        ],
+        "levelText": "Undergraduate / Degree",
+        "fields": [
+            "Information Technology",
+            "Engineering",
+            "Business"
+        ],
+        "fieldText": "Information Technology, Engineering, Business and other approved fields.",
+        "eligibility": "Eligible Malaysian students who meet the academic and programme-specific requirements.",
+        "deadline": "Varies by intake.",
+        "deadlineDate": null,
+        "link": "https://www.tm.com.my/",
+        "bumiputeraOnly": false,
+        "sabahOnly": false,
+        "incomeConsidered": false
+    },
+    {
+        "id": 10,
+        "name": "Hong Leong Foundation Scholarship",
+        "provider": "Hong Leong Foundation",
+        "levels": [
+            "Undergraduate"
+        ],
+        "levelText": "Undergraduate / Degree",
+        "fields": [
+            "Any"
+        ],
+        "fieldText": "Various disciplines, subject to the scholarship terms.",
+        "eligibility": "Malaysian students who meet the foundation's academic and financial requirements.",
+        "deadline": "Check the official scholarship announcement.",
+        "deadlineDate": null,
+        "link": "https://www.hongleongcsr.org/index.php/hong-leong-foundation/education/scholarships/undergraduate-scholarship",
+        "bumiputeraOnly": false,
+        "sabahOnly": false,
+        "incomeConsidered": true
+    },
+    {
+        "id": 11,
+        "name": "Maybank Group Scholarship Programme",
+        "provider": "Maybank Foundation",
+        "levels": [
+            "Undergraduate"
+        ],
+        "levelText": "Undergraduate / Degree",
+        "fields": [
+            "Banking",
+            "Finance",
+            "Business"
+        ],
+        "fieldText": "Banking, Finance, Business and future-ready disciplines.",
+        "eligibility": "Malaysian students with strong academic performance, extracurricular involvement and leadership qualities. Specific university and household income criteria apply.",
+        "deadline": "Depends on the annual intake.",
+        "deadlineDate": null,
+        "link": "https://maybankfoundation.com/what-we-do/our-pillars/education/maybank-groups-scholarship-programme/",
+        "bumiputeraOnly": false,
+        "sabahOnly": false,
+        "incomeConsidered": true
+    },
+    {
+        "id": 12,
+        "name": "ASEAN-Maybank Scholarship",
+        "provider": "Maybank Foundation and ASEAN Secretariat",
+        "levels": [
+            "Undergraduate"
+        ],
+        "levelText": "Undergraduate / Degree",
+        "fields": [
+            "Accounting",
+            "Business",
+            "Finance",
+            "Data Science",
+            "Information Technology"
+        ],
+        "fieldText": "Accounting, Business, Finance, Data Science, Information Technology and other approved disciplines.",
+        "eligibility": "ASEAN nationals who meet the academic requirements and are accepted into an eligible ASEAN University Network institution outside their home country.",
+        "deadline": "Annual application period; check the official announcement.",
+        "deadlineDate": null,
+        "link": "https://maybankfoundation.com/what-we-do/our-pillars/education/asean-maybank-scholarship/",
+        "bumiputeraOnly": false,
+        "sabahOnly": false,
+        "incomeConsidered": false
+    },
+    {
+        "id": 13,
+        "name": "CIMB ASEAN Scholarship",
+        "provider": "CIMB Group",
+        "levels": [
+            "Undergraduate"
+        ],
+        "levelText": "Undergraduate / Degree",
+        "fields": [
+            "Business",
+            "Finance",
+            "Technology"
+        ],
+        "fieldText": "Business, Finance, Technology and other approved disciplines.",
+        "eligibility": "Malaysian citizens for local studies; Malaysian and other ASEAN citizens may apply for eligible overseas studies. Academic and selection requirements apply.",
+        "deadline": "Next application period announced by CIMB. The official page currently lists April 2027.",
+        "deadlineDate": "2027-04",
+        "link": "https://www.cimb.com/en/careers/i-am/undergraduate/cimb-asean-scholarship.html",
+        "bumiputeraOnly": false,
+        "sabahOnly": false,
+        "incomeConsidered": false
+    },
+    {
+        "id": 14,
+        "name": "Taylor's University Undergraduate Scholarships",
+        "provider": "Taylor's University",
+        "levels": [
+            "Undergraduate"
+        ],
+        "levelText": "Undergraduate / Degree",
+        "fields": [
+            "Any"
+        ],
+        "fieldText": "Various undergraduate programmes offered by Taylor's University.",
+        "eligibility": "Students who meet the academic requirements and scholarship-specific conditions.",
+        "deadline": "Depends on the university intake and scholarship.",
+        "deadlineDate": null,
+        "link": "https://university.taylors.edu.my/en/study/scholarships-and-financial-aid/undergraduate-scholarships.html",
+        "bumiputeraOnly": false,
+        "sabahOnly": false,
+        "incomeConsidered": false
+    },
+    {
+        "id": 15,
+        "name": "Yayasan Sime Darby Scholarship",
+        "provider": "Yayasan Sime Darby",
+        "levels": [
+            "Undergraduate"
+        ],
+        "levelText": "Undergraduate / Degree",
+        "fields": [
+            "Any",
+            "Business",
+            "Engineering",
+            "Sustainability"
+        ],
+        "fieldText": "Various approved disciplines, including fields relevant to business, engineering and sustainability.",
+        "eligibility": "Malaysian students with good academic performance who meet the scholarship programme requirements.",
+        "deadline": "Check the official scholarship announcement.",
+        "deadlineDate": null,
+        "link": "https://www.yayasansimedarby.com/",
+        "bumiputeraOnly": false,
+        "sabahOnly": false,
+        "incomeConsidered": false
+    }
 ];
 
-/* ==========================================================================
-   Application State & Storage Keys
-   ========================================================================== */
-const STORAGE_KEY_SAVED = 'scholarfinder_saved_ids';
-const STORAGE_KEY_USER = 'scholarfinder_user_email';
-let lastViewBeforeDetails = 'search';
+// LocalStorage key for persisting saved/bookmarked scholarships
+const STORAGE_KEY = "scholarfinder_saved_ids";
 
-/* ==========================================================================
-   Utility Functions
-   ========================================================================== */
+// Application State
+let savedIds = loadSavedIds();
+let showingSavedOnly = false;
+let currentQuery = "";
+let selectedLevel = "All";
+let selectedField = "All";
+let selectedProvider = "All";
+
+// DOM Elements
+const gridEl = document.getElementById("scholarship-grid");
+const emptyStateEl = document.getElementById("empty-state");
+const searchInput = document.getElementById("search-input");
+const searchBtn = document.getElementById("search-btn");
+const levelFilter = document.getElementById("level-filter");
+const fieldFilter = document.getElementById("field-filter");
+const providerFilter = document.getElementById("provider-filter");
+const clearFiltersBtn = document.getElementById("clear-filters-btn");
+const resultCountEl = document.getElementById("result-count");
+const savedBadge = document.getElementById("saved-count-badge");
+const mobileSavedBadge = document.getElementById("mobile-saved-count");
+const sectionHeading = document.getElementById("section-heading");
+const sectionSubheading = document.getElementById("section-subheading");
+const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+const mobileMenu = document.getElementById("mobile-menu");
 
 /**
- * Loads bookmarked scholarship IDs from localStorage.
+ * Load saved scholarship IDs from localStorage safely
  */
-function getSavedIds() {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY_SAVED);
-    return raw ? JSON.parse(raw) : [];
-  } catch (err) {
-    return [];
-  }
+function loadSavedIds() {
+    try {
+        const stored = localStorage.getItem(STORAGE_KEY);
+        return stored ? JSON.parse(stored) : [];
+    } catch (e) {
+        return [];
+    }
 }
 
 /**
- * Persists bookmarked scholarship IDs to localStorage and updates the nav badge.
+ * Save current bookmarked scholarship IDs to localStorage
  */
-function setSavedIds(ids) {
-  localStorage.setItem(STORAGE_KEY_SAVED, JSON.stringify(ids));
-  updateSavedBadge();
+function persistSavedIds() {
+    try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(savedIds));
+    } catch (e) {
+        console.warn("Unable to save bookmarks to localStorage:", e);
+    }
 }
 
 /**
- * Toggles a scholarship bookmark in localStorage.
- */
-function toggleSaveScholarship(id) {
-  const saved = getSavedIds();
-  const index = saved.indexOf(id);
-  let isNowSaved = false;
-
-  if (index === -1) {
-    saved.push(id);
-    isNowSaved = true;
-    showToast('Scholarship saved to your favourites.');
-  } else {
-    saved.splice(index, 1);
-    isNowSaved = false;
-    showToast('Removed from saved scholarships.');
-  }
-
-  setSavedIds(saved);
-  return isNowSaved;
-}
-
-/**
- * Updates the count badge on the "Saved" navigation link.
- */
-function updateSavedBadge() {
-  const badge = document.getElementById('savedCountBadge');
-  if (!badge) return;
-  const count = getSavedIds().length;
-  badge.textContent = count;
-  badge.hidden = count === 0;
-}
-
-/**
- * Calculates days remaining until a deadline and returns a display label and CSS status class.
- */
-function getDeadlineInfo(deadlineStr) {
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  const due = new Date(deadlineStr + 'T00:00:00');
-  const diffDays = Math.ceil((due - today) / (1000 * 60 * 60 * 24));
-
-  if (diffDays < 0) {
-    return { label: 'Closed', status: 'closed', days: diffDays };
-  }
-  if (diffDays === 0) {
-    return { label: 'Closes today', status: 'urgent', days: 0 };
-  }
-  if (diffDays <= 30) {
-    return { label: `${diffDays} days left`, status: 'urgent', days: diffDays };
-  }
-  return { label: `${diffDays} days left`, status: 'open', days: diffDays };
-}
-
-/**
- * Formats an ISO date string (YYYY-MM-DD) into a readable Malaysian date format.
- */
-function formatDate(deadlineStr) {
-  const date = new Date(deadlineStr + 'T00:00:00');
-  return date.toLocaleDateString('en-MY', {
-    day: 'numeric',
-    month: 'short',
-    year: 'numeric'
-  });
-}
-
-/**
- * Displays a brief floating toast notification.
- */
-let toastTimer = null;
-function showToast(message) {
-  const toast = document.getElementById('toast');
-  if (!toast) return;
-  toast.textContent = message;
-  toast.hidden = false;
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => {
-    toast.hidden = true;
-  }, 2800);
-}
-
-/* ==========================================================================
-   Navigation & View Switching
-   ========================================================================== */
-
-/**
- * Switches between the 7 SPA views, updates the active nav link, and closes the mobile menu.
- */
-function switchView(viewName) {
-  const views = document.querySelectorAll('.view');
-  views.forEach((section) => {
-    const isTarget = section.id === `view-${viewName}`;
-    section.classList.toggle('active', isTarget);
-    section.hidden = !isTarget;
-  });
-
-  const navLinks = document.querySelectorAll('.nav-link');
-  navLinks.forEach((link) => {
-    const target = link.getAttribute('data-view');
-    const isActive = target === viewName || (viewName === 'details' && target === lastViewBeforeDetails);
-    link.classList.toggle('active', isActive);
-  });
-
-  // Close mobile hamburger menu if open
-  const navContainer = document.getElementById('navLinks');
-  const hamburgerBtn = document.getElementById('hamburgerBtn');
-  if (navContainer && navContainer.classList.contains('open')) {
-    navContainer.classList.remove('open');
-    hamburgerBtn.setAttribute('aria-expanded', 'false');
-  }
-
-  // Refresh dynamic views when visited
-  if (viewName === 'saved') {
-    renderSavedScholarships();
-  } else if (viewName === 'search') {
-    applySearchAndFilters();
-  }
-
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-}
-
-/* ==========================================================================
-   Rendering Functions
-   ========================================================================== */
-
-/**
- * Builds the HTML markup for a single scholarship card.
- */
-function createScholarshipCardHTML(item) {
-  const deadlineInfo = getDeadlineInfo(item.deadline);
-  const badgeClass =
-    deadlineInfo.status === 'closed'
-      ? 'deadline-badge closed'
-      : deadlineInfo.status === 'urgent'
-        ? 'deadline-badge urgent'
-        : 'deadline-badge';
-
-  return `
-    <article class="scholarship-card">
-      <div class="card-image-placeholder">
-        <span class="placeholder-tag">${item.level}</span>
-        <span class="${badgeClass}">${deadlineInfo.label}</span>
-      </div>
-      <div class="scholarship-card-body">
-        <h3>${item.name}</h3>
-        <p class="card-provider">${item.provider}</p>
-        <div class="card-meta-list">
-          <span class="meta-pill">${item.field}</span>
-        </div>
-        <div class="scholarship-card-footer">
-          <span class="card-deadline-text">Due: ${formatDate(item.deadline)}</span>
-          <button type="button" class="btn btn-outline view-details-btn" data-id="${item.id}">
-            View Details
-          </button>
-        </div>
-      </div>
-    </article>
-  `;
-}
-
-/**
- * Renders the 3 Popular Scholarships on the Home view.
- */
-function renderPopularScholarships() {
-  const grid = document.getElementById('popularScholarshipsGrid');
-  if (!grid) return;
-  const popularIds = ['ums-scholarship', 'mara-scholarship', 'jpa-scholarship'];
-  const items = SCHOLARSHIPS.filter((s) => popularIds.includes(s.id));
-  grid.innerHTML = items.map(createScholarshipCardHTML).join('');
-}
-
-/**
- * Populates the Level, Field, and Provider dropdown filters from the scholarship dataset.
+ * Dynamically populate Field and Provider dropdowns from the data
  */
 function populateFilterDropdowns() {
-  const levelSelect = document.getElementById('filterLevel');
-  const fieldSelect = document.getElementById('filterField');
-  const providerSelect = document.getElementById('filterProvider');
+    // Collect unique fields (exclude "Any" from the dropdown options as it matches all)
+    const fieldSet = new Set();
+    const providerSet = new Set();
 
-  const levels = [...new Set(SCHOLARSHIPS.map((s) => s.level))].sort();
-  const fields = [...new Set(SCHOLARSHIPS.map((s) => s.field))].sort();
-  const providers = [...new Set(SCHOLARSHIPS.map((s) => s.provider))].sort();
+    scholarships.forEach(item => {
+        if (Array.isArray(item.fields)) {
+            item.fields.forEach(f => {
+                if (f && f.trim().toLowerCase() !== "any") {
+                    fieldSet.add(f.trim());
+                }
+            });
+        }
+        if (item.provider) {
+            providerSet.add(item.provider.trim());
+        }
+    });
 
-  levels.forEach((val) => {
-    levelSelect.insertAdjacentHTML('beforeend', `<option value="${val}">${val}</option>`);
-  });
-  fields.forEach((val) => {
-    fieldSelect.insertAdjacentHTML('beforeend', `<option value="${val}">${val}</option>`);
-  });
-  providers.forEach((val) => {
-    providerSelect.insertAdjacentHTML('beforeend', `<option value="${val}">${val}</option>`);
-  });
+    // Populate Field dropdown
+    Array.from(fieldSet).sort().forEach(field => {
+        const opt = document.createElement("option");
+        opt.value = field;
+        opt.textContent = field;
+        fieldFilter.appendChild(opt);
+    });
+
+    // Populate Provider dropdown
+    Array.from(providerSet).sort().forEach(provider => {
+        const opt = document.createElement("option");
+        opt.value = provider;
+        opt.textContent = provider;
+        providerFilter.appendChild(opt);
+    });
 }
 
 /**
- * Filters SCHOLARSHIPS based on the search query and 4 dropdown filters, then renders results.
+ * Render scholarship cards based on search, dropdown filters, and saved view
  */
-function applySearchAndFilters() {
-  const query = document.getElementById('searchInput').value.trim().toLowerCase();
-  const level = document.getElementById('filterLevel').value;
-  const field = document.getElementById('filterField').value;
-  const provider = document.getElementById('filterProvider').value;
-  const deadlineFilter = document.getElementById('filterDeadline').value;
+function renderScholarships() {
+    gridEl.innerHTML = "";
 
-  const filtered = SCHOLARSHIPS.filter((item) => {
-    const matchesQuery =
-      !query ||
-      item.name.toLowerCase().includes(query) ||
-      item.provider.toLowerCase().includes(query) ||
-      item.field.toLowerCase().includes(query) ||
-      item.level.toLowerCase().includes(query);
+    const filtered = scholarships.filter(item => {
+        // Saved filter
+        const matchesSaved = showingSavedOnly ? savedIds.includes(item.id) : true;
 
-    const matchesLevel = !level || item.level === level;
-    const matchesField = !field || item.field === field;
-    const matchesProvider = !provider || item.provider === provider;
+        // Level filter (uses levels array only, not display text)
+        const matchesLevel = selectedLevel === "All" ||
+            (Array.isArray(item.levels) && item.levels.includes(selectedLevel));
 
-    let matchesDeadline = true;
-    const { days } = getDeadlineInfo(item.deadline);
-    if (deadlineFilter === 'open') matchesDeadline = days >= 0;
-    else if (deadlineFilter === '30') matchesDeadline = days >= 0 && days <= 30;
-    else if (deadlineFilter === '60') matchesDeadline = days >= 0 && days <= 60;
-    else if (deadlineFilter === 'closed') matchesDeadline = days < 0;
+        // Field filter (treats "Any" as matching all fields)
+        const matchesField = selectedField === "All" ||
+            (Array.isArray(item.fields) && (
+                item.fields.includes("Any") ||
+                item.fields.includes(selectedField)
+            ));
 
-    return matchesQuery && matchesLevel && matchesField && matchesProvider && matchesDeadline;
-  });
+        // Provider filter
+        const matchesProvider = selectedProvider === "All" || item.provider === selectedProvider;
 
-  const grid = document.getElementById('searchResultsGrid');
-  const countEl = document.getElementById('searchResultCount');
+        // Search box keyword filter
+        const q = currentQuery.trim().toLowerCase();
+        const matchesQuery = q === "" ||
+            (item.name && item.name.toLowerCase().includes(q)) ||
+            (item.provider && item.provider.toLowerCase().includes(q)) ||
+            (item.levelText && item.levelText.toLowerCase().includes(q)) ||
+            (item.fieldText && item.fieldText.toLowerCase().includes(q)) ||
+            (item.eligibility && item.eligibility.toLowerCase().includes(q));
 
-  countEl.textContent = `Showing ${filtered.length} ${filtered.length === 1 ? 'scholarship' : 'scholarships'}`;
+        return matchesSaved && matchesLevel && matchesField && matchesProvider && matchesQuery;
+    });
 
-  if (filtered.length === 0) {
-    grid.innerHTML = `
-      <div class="card empty-state" style="grid-column: 1 / -1;">
-        <h3>No matching scholarships found</h3>
-        <p class="text-muted">Try adjusting your search keywords or clearing one of the filters.</p>
-      </div>
-    `;
-    return;
-  }
+    // Update section headings
+    if (showingSavedOnly) {
+        sectionHeading.textContent = "Saved Scholarships";
+        sectionSubheading.textContent = "Your bookmarked opportunities for quick access.";
+    } else if (currentQuery.trim() !== "") {
+        sectionHeading.textContent = `Search Results for "${currentQuery.trim()}"`;
+        sectionSubheading.textContent = "Filtered by your active search and dropdown selections.";
+    } else {
+        sectionHeading.textContent = "Featured Scholarships";
+        sectionSubheading.textContent = "Explore top active opportunities open for Malaysian applicants.";
+    }
 
-  grid.innerHTML = filtered.map(createScholarshipCardHTML).join('');
+    // Update result count badge
+    resultCountEl.textContent = `${filtered.length} ${filtered.length === 1 ? "scholarship" : "scholarships"} found`;
+
+    if (filtered.length === 0) {
+        emptyStateEl.classList.remove("hidden");
+        return;
+    }
+
+    emptyStateEl.classList.add("hidden");
+
+    filtered.forEach(item => {
+        const isSaved = savedIds.includes(item.id);
+        const card = document.createElement("article");
+        card.className = "scholarship-card animate-fade-in bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between";
+
+        card.innerHTML = `
+            <div>
+                <!-- Card Header: Provider & Bookmark Button -->
+                <div class="flex items-start justify-between gap-3 mb-3">
+                    <p class="text-xs font-semibold uppercase tracking-wider text-blue-600">${item.provider}</p>
+                    <button
+                        onclick="toggleSave(${JSON.stringify(item.id)})"
+                        aria-label="Save scholarship"
+                        class="p-2 -mt-1 -mr-1 rounded-lg transition ${isSaved ? 'text-blue-600 bg-blue-50' : 'text-slate-400 hover:text-blue-600 hover:bg-blue-50'}"
+                    >
+                        <svg class="w-5 h-5" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Scholarship Name -->
+                <h3 class="text-lg font-bold text-slate-900 leading-snug mb-4">${item.name}</h3>
+
+                <!-- Scholarship Details (Display text only) -->
+                <div class="space-y-2.5 text-sm text-slate-700 border-t border-slate-100 pt-4 mb-5">
+                    <div>
+                        <span class="font-semibold text-slate-900">Level:</span> ${item.levelText}
+                    </div>
+                    <div>
+                        <span class="font-semibold text-slate-900">Field:</span> ${item.fieldText}
+                    </div>
+                    <div>
+                        <span class="font-semibold text-slate-900">Eligibility:</span> ${item.eligibility}
+                    </div>
+                    <div>
+                        <span class="font-semibold text-slate-900">Deadline:</span> ${item.deadline}
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card Action Footer -->
+            <div class="flex gap-2.5 pt-2">
+                <a
+                    href="${item.link}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="flex-1 text-center bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold py-2.5 px-4 rounded-xl transition shadow-sm"
+                >
+                    Official Link
+                </a>
+                <button
+                    onclick="toggleSave(${JSON.stringify(item.id)})"
+                    class="px-4 py-2.5 rounded-xl text-sm font-semibold border transition ${isSaved ? 'border-blue-200 bg-blue-50 text-blue-700' : 'border-slate-200 text-slate-700 hover:border-blue-300 hover:text-blue-600'}"
+                >
+                    ${isSaved ? 'Saved' : 'Save'}
+                </button>
+            </div>
+        `;
+        gridEl.appendChild(card);
+    });
 }
 
 /**
- * Renders the full Scholarship Details view for a selected scholarship ID.
+ * Toggle saving a scholarship by ID and persist to localStorage
  */
-function openScholarshipDetails(id, fromView = 'search') {
-  const item = SCHOLARSHIPS.find((s) => s.id === id);
-  if (!item) return;
-
-  lastViewBeforeDetails = fromView;
-  const deadlineInfo = getDeadlineInfo(item.deadline);
-  const isSaved = getSavedIds().includes(item.id);
-  const container = document.getElementById('detailsContent');
-
-  container.innerHTML = `
-    <div class="details-cover">
-      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-        <path d="M6 12v5c3 3 9 3 12 0v-5" />
-      </svg>
-      <strong>${item.level} · ${deadlineInfo.label}</strong>
-    </div>
-    <div class="details-body">
-      <div class="details-header">
-        <h1 id="detailsTitle">${item.name}</h1>
-        <p class="details-provider">${item.provider}</p>
-      </div>
-
-      <div class="info-tiles">
-        <div class="info-tile">
-          <span class="info-tile-label">Deadline</span>
-          <span class="info-tile-value">${formatDate(item.deadline)} (${deadlineInfo.label})</span>
-        </div>
-        <div class="info-tile">
-          <span class="info-tile-label">Award</span>
-          <span class="info-tile-value">${item.award}</span>
-        </div>
-        <div class="info-tile">
-          <span class="info-tile-label">Study Level</span>
-          <span class="info-tile-value">${item.level}</span>
-        </div>
-      </div>
-
-      <div class="details-section">
-        <h2>About This Scholarship</h2>
-        <p>${item.description}</p>
-      </div>
-
-      <div class="details-section">
-        <h2>Eligibility</h2>
-        <ul class="checklist">
-          ${item.eligibility
-            .map(
-              (rule) => `
-              <li>
-                <span class="checklist-icon" aria-hidden="true">&#10003;</span>
-                <span>${rule}</span>
-              </li>
-            `
-            )
-            .join('')}
-        </ul>
-      </div>
-
-      <div class="details-actions">
-        <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
-          Apply Now
-        </a>
-        <button type="button" class="btn btn-secondary btn-lg" id="detailSaveBtn" data-id="${item.id}">
-          ${isSaved ? 'Saved ✓' : 'Save Scholarship'}
-        </button>
-      </div>
-    </div>
-  `;
-
-  const saveBtn = document.getElementById('detailSaveBtn');
-  saveBtn.addEventListener('click', () => {
-    const nowSaved = toggleSaveScholarship(item.id);
-    saveBtn.textContent = nowSaved ? 'Saved ✓' : 'Save Scholarship';
-  });
-
-  switchView('details');
+function toggleSave(id) {
+    const index = savedIds.indexOf(id);
+    if (index > -1) {
+        savedIds.splice(index, 1);
+        showToast("Removed from saved scholarships.");
+    } else {
+        savedIds.push(id);
+        showToast("Scholarship saved to your list!");
+    }
+    persistSavedIds();
+    updateSavedCounters();
+    renderScholarships();
 }
 
 /**
- * Renders the user's saved scholarships from localStorage, or an empty state if none exist.
+ * Update saved counters in desktop & mobile navbars
  */
-function renderSavedScholarships() {
-  const container = document.getElementById('savedScholarshipsContainer');
-  if (!container) return;
-
-  const savedIds = getSavedIds();
-  const savedItems = SCHOLARSHIPS.filter((s) => savedIds.includes(s.id));
-
-  if (savedItems.length === 0) {
-    container.innerHTML = `
-      <div class="card empty-state">
-        <div class="empty-icon" aria-hidden="true">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
-          </svg>
-        </div>
-        <h3>No saved scholarships yet</h3>
-        <p class="text-muted">Browse our scholarship catalogue and click "Save Scholarship" to bookmark opportunities here.</p>
-        <button type="button" class="btn btn-primary" data-view="search">Explore Scholarships</button>
-      </div>
-    `;
-    return;
-  }
-
-  container.innerHTML = `<div class="grid-3">${savedItems.map(createScholarshipCardHTML).join('')}</div>`;
-}
-
-/* ==========================================================================
-   // AI MATCHER (Function Stub)
-   To be implemented later with weighted scoring / AI ranking logic.
-   ========================================================================== */
-/**
- * Accepts the 5 student profile inputs from the AI Matcher form and will
- * later return an array of ranked scholarship matches.
- */
-function runAiMatcher(cgpa, studyLevel, fieldOfStudy, state, incomeBand) {
-  // TODO: Implement actual AI matching & ranking algorithm here.
-  console.log('AI Matcher inputs received:', {
-    cgpa,
-    studyLevel,
-    fieldOfStudy,
-    state,
-    incomeBand
-  });
-  return [];
-}
-
-/* ==========================================================================
-   Event Listeners & Initialisation
-   ========================================================================== */
-
-/**
- * Updates the Login button text in the navbar based on simulated login state.
- */
-function updateAuthUI() {
-  const loginBtn = document.getElementById('navLoginBtn');
-  if (!loginBtn) return;
-  const userEmail = localStorage.getItem(STORAGE_KEY_USER);
-  if (userEmail) {
-    loginBtn.textContent = 'Account';
-    loginBtn.setAttribute('title', `Logged in as ${userEmail}`);
-  } else {
-    loginBtn.textContent = 'Log In';
-    loginBtn.removeAttribute('title');
-  }
+function updateSavedCounters() {
+    savedBadge.textContent = savedIds.length;
+    mobileSavedBadge.textContent = savedIds.length;
 }
 
 /**
- * Wires up all navigation, search, filter, matcher, provider, and login events.
+ * Switch view to show only saved scholarships
  */
-function initApp() {
-  populateFilterDropdowns();
-  renderPopularScholarships();
-  updateSavedBadge();
-  updateAuthUI();
-
-  // Global delegated click handler for view navigation and "View Details" buttons
-  document.addEventListener('click', (e) => {
-    const viewTrigger = e.target.closest('[data-view]');
-    if (viewTrigger) {
-      e.preventDefault();
-      const targetView = viewTrigger.getAttribute('data-view');
-      switchView(targetView);
-      return;
-    }
-
-    const detailsBtn = e.target.closest('.view-details-btn');
-    if (detailsBtn) {
-      const id = detailsBtn.getAttribute('data-id');
-      const currentActive = document.querySelector('.view.active');
-      const fromView = currentActive ? currentActive.id.replace('view-', '') : 'search';
-      openScholarshipDetails(id, fromView);
-    }
-  });
-
-  // Back to Search button in Details view
-  document.getElementById('backToSearchBtn').addEventListener('click', () => {
-    switchView(lastViewBeforeDetails === 'saved' ? 'saved' : 'search');
-  });
-
-  // Mobile hamburger toggle
-  const hamburgerBtn = document.getElementById('hamburgerBtn');
-  const navLinks = document.getElementById('navLinks');
-  hamburgerBtn.addEventListener('click', () => {
-    const isOpen = navLinks.classList.toggle('open');
-    hamburgerBtn.setAttribute('aria-expanded', String(isOpen));
-  });
-
-  // Home search form jumps directly to Search view with query applied
-  document.getElementById('homeSearchForm').addEventListener('submit', (e) => {
-    e.preventDefault();
-    const query = document.getElementById('homeSearchInput').value;
-    document.getElementById('searchInput').value = query;
-    switchView('search');
-  });
-
-  // Search view form & live dropdown filters
-  document.getElementById('searchForm').addEventListener('submit', (e) => {
-    e.preventDefault();
-    applySearchAndFilters();
-  });
-
-  document.getElementById('searchInput').addEventListener('input', applySearchAndFilters);
-  ['filterLevel', 'filterField', 'filterProvider', 'filterDeadline'].forEach((id) => {
-    document.getElementById(id).addEventListener('change', applySearchAndFilters);
-  });
-
-  document.getElementById('resetFiltersBtn').addEventListener('click', () => {
-    document.getElementById('searchInput').value = '';
-    document.getElementById('filterLevel').value = '';
-    document.getElementById('filterField').value = '';
-    document.getElementById('filterProvider').value = '';
-    document.getElementById('filterDeadline').value = '';
-    applySearchAndFilters();
-  });
-
-  // AI Matcher form handler (calls the stub function)
-  document.getElementById('matcherForm').addEventListener('submit', (e) => {
-    e.preventDefault();
-    const cgpa = parseFloat(document.getElementById('matcherCgpa').value);
-    const studyLevel = document.getElementById('matcherLevel').value;
-    const fieldOfStudy = document.getElementById('matcherField').value;
-    const state = document.getElementById('matcherState').value;
-    const incomeBand = document.getElementById('matcherIncome').value;
-
-    const resultsContainer = document.getElementById('matcherResultsContent');
-    if (isNaN(cgpa) || !studyLevel || !fieldOfStudy || !state || !incomeBand) {
-      showToast('Please complete all fields to run the matcher.');
-      return;
-    }
-
-    // Call the AI Matcher stub
-    runAiMatcher(cgpa, studyLevel, fieldOfStudy, state, incomeBand);
-
-    resultsContainer.innerHTML = `
-      <div class="empty-icon" aria-hidden="true">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4" />
-        </svg>
-      </div>
-      <h3>AI Matching Coming Soon</h3>
-      <p class="text-muted">Your profile (CGPA <strong>${cgpa.toFixed(2)}</strong>, <strong>${studyLevel}</strong>, <strong>${fieldOfStudy}</strong>, <strong>${state}</strong>, <strong>${incomeBand}</strong>) has been received. Ranked matching logic will be connected here.</p>
-    `;
-  });
-
-  // Provider Submission form validation & success state
-  document.getElementById('providerForm').addEventListener('submit', (e) => {
-    e.preventDefault();
-    const orgName = document.getElementById('orgName').value.trim();
-    const contactEmail = document.getElementById('contactEmail').value.trim();
-    const title = document.getElementById('scholarshipTitle').value.trim();
-    const deadline = document.getElementById('applicationDeadline').value;
-    const description = document.getElementById('scholarshipDescription').value.trim();
-
-    const errorBanner = document.getElementById('providerErrorBanner');
-    const successBanner = document.getElementById('providerSuccessBanner');
-
-    errorBanner.hidden = true;
-    successBanner.hidden = true;
-
-    if (!orgName || !contactEmail || !title || !deadline || !description) {
-      errorBanner.textContent = 'Please fill in all required fields marked with *.';
-      errorBanner.hidden = false;
-      return;
-    }
-
-    if (!contactEmail.includes('@')) {
-      errorBanner.textContent = 'Please enter a valid contact email address.';
-      errorBanner.hidden = false;
-      return;
-    }
-
-    successBanner.hidden = false;
-    e.target.reset();
-    showToast('Submission sent for review.');
-  });
-
-  // Simulated Login form
-  document.getElementById('loginForm').addEventListener('submit', (e) => {
-    e.preventDefault();
-    const email = document.getElementById('loginEmail').value.trim();
-    const password = document.getElementById('loginPassword').value.trim();
-    const alertBox = document.getElementById('loginAlert');
-
-    if (!email || !password) {
-      alertBox.textContent = 'Please enter both your email address and password.';
-      alertBox.hidden = false;
-      return;
-    }
-
-    alertBox.hidden = true;
-    localStorage.setItem(STORAGE_KEY_USER, email);
-    updateAuthUI();
-    showToast(`Welcome back, ${email}!`);
-    e.target.reset();
-    switchView('home');
-  });
-
-  // Simulated Sign Up link
-  document.getElementById('signupLink').addEventListener('click', (e) => {
-    e.preventDefault();
-    showToast('Sign up is simulated in this demo. Enter any email and password to log in.');
-  });
+function toggleSavedFilter() {
+    showingSavedOnly = true;
+    mobileMenu.classList.add("hidden");
+    renderScholarships();
+    document.getElementById("scholarships").scrollIntoView({ behavior: "smooth" });
 }
 
-document.addEventListener('DOMContentLoaded', initApp);
+/**
+ * Clear all active filters, search query, and saved view
+ */
+function clearAllFilters() {
+    showingSavedOnly = false;
+    currentQuery = "";
+    selectedLevel = "All";
+    selectedField = "All";
+    selectedProvider = "All";
+
+    searchInput.value = "";
+    levelFilter.value = "All";
+    fieldFilter.value = "All";
+    providerFilter.value = "All";
+
+    renderScholarships();
+}
+
+/**
+ * Display a temporary toast notification
+ */
+let toastTimeout;
+function showToast(message) {
+    const toast = document.getElementById("toast");
+    const toastMessage = document.getElementById("toast-message");
+    toastMessage.textContent = message;
+    toast.classList.remove("translate-y-20", "opacity-0");
+
+    clearTimeout(toastTimeout);
+    toastTimeout = setTimeout(() => {
+        toast.classList.add("translate-y-20", "opacity-0");
+    }, 2800);
+}
+
+// Event Listeners
+searchBtn.addEventListener("click", () => {
+    showingSavedOnly = false;
+    currentQuery = searchInput.value;
+    renderScholarships();
+    document.getElementById("scholarships").scrollIntoView({ behavior: "smooth" });
+});
+
+searchInput.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") {
+        showingSavedOnly = false;
+        currentQuery = searchInput.value;
+        renderScholarships();
+        document.getElementById("scholarships").scrollIntoView({ behavior: "smooth" });
+    }
+});
+
+levelFilter.addEventListener("change", (e) => {
+    selectedLevel = e.target.value;
+    renderScholarships();
+});
+
+fieldFilter.addEventListener("change", (e) => {
+    selectedField = e.target.value;
+    renderScholarships();
+});
+
+providerFilter.addEventListener("change", (e) => {
+    selectedProvider = e.target.value;
+    renderScholarships();
+});
+
+clearFiltersBtn.addEventListener("click", clearAllFilters);
+
+mobileMenuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+});
+
+// Initialize on page load
+window.addEventListener("DOMContentLoaded", () => {
+    updateSavedCounters();
+    populateFilterDropdowns();
+    renderScholarships();
+});
