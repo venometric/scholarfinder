@@ -428,6 +428,14 @@ function createScholarshipRow(scholarship) {
     const thumb = document.createElement('div');
     thumb.className = 'result-thumb';
     thumb.setAttribute('aria-hidden', 'true');
+    const initials = scholarship.provider
+        .replace(/[^A-Za-z0-9\s]/g, '')
+        .split(/\s+/)
+        .filter(Boolean)
+        .slice(0, 2)
+        .map((word) => word[0].toUpperCase())
+        .join('');
+    thumb.textContent = initials || 'SF';
 
     const info = document.createElement('div');
     info.className = 'result-info';
