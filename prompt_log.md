@@ -2,14 +2,6 @@
 **Owner:** Member 3 | **Tool:** Gemini Canvas | **Report section:** 4
 
 ## 1. Master Prompts
-### Prompt M1 – [date/time]
-**Tool:** Gemini Canvas
-**Prompt (copy-paste exactly):**
-> (paste here)
-
-**Result:** (what was generated)
-**Screenshot:** (filename)
-
 ### Prompt M1 – [19 Dec 2026]
 **Tool:** Gemini Canvas
 **Prompt (copy-paste exactly):**
@@ -87,11 +79,6 @@
 
 
 ## 3. Debugging Narratives
-### Bug 1 – [Prompt #]
-- **Problem:**
-- **Cause:**
-- **Prompt/fix that solved it:**
-
 ### Bug 1 – [Prompt 1]
 - **Problem:** The test prompt asked for separate index.html, styles.css and main.js, but Gemini returned one HTML file with inline CSS and JS.
 - **Cause:** Canvas defaults to a single-file preview, and "output separate files" was only one line in a long prompt.
