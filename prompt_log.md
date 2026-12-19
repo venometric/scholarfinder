@@ -15,8 +15,9 @@
 **Prompt (copy-paste exactly):**
 > Create a single-page website called ScholarFinder, a Malaysian scholarship search site. Include a navbar (Home, Scholarships, AI Matcher, Saved), a hero section with a search bar, and 3 sample scholarship cards. Use blue and white colours. Output separate index.html, styles.css and main.js files.
 
-**Result:** (what was generated)
-**Screenshot:** (filename)
+**Result:** ScholarFinder Wbsite
+**Screenshot:** <img width="1096" height="913" alt="image" src="https://github.com/user-attachments/assets/22d14fe6-d0a2-426e-8933-6714e4a34ea4" />
+
 
 ## 2. Prompt Iterations
 | # | Date | Issue / Goal | Prompt used | Result | Screenshot |
