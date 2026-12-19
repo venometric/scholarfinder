@@ -1,50 +1,336 @@
-// PLACEHOLDER DATA – will be replaced with the real scholarships.json
+// Verified Malaysian scholarship data
 const scholarships = [
-    {
-        id: 'ums-scholarship',
-        name: 'UMS Scholarship (Undergraduate)',
-        provider: 'Universiti Malaysia Sabah',
-        levelText: "Bachelor's Degree",
-        fieldText: 'All Fields',
-        eligibility: [
-            'Citizenship and academic requirements (verify with provider)',
-            'Field of study and institution requirements (verify with provider)'
-        ],
-        deadline: '31 Dec 2026',
-        link: 'https://www.ums.edu.my/',
-        levels: ['Undergraduate'],
-        fields: ['All Fields']
-    },
-    {
-        id: 'mara-scholarship',
-        name: 'MARA Scholarship',
-        provider: 'Majlis Amanah Rakyat',
-        levelText: 'Undergraduate',
-        fieldText: 'Engineering, Science, Business',
-        eligibility: [
-            'Citizenship and academic requirements (verify with provider)',
-            'Field of study and institution requirements (verify with provider)'
-        ],
-        deadline: '15 Jan 2027',
-        link: 'https://www.mara.gov.my/',
-        levels: ['Undergraduate'],
-        fields: ['Engineering', 'Science', 'Business']
-    },
-    {
-        id: 'jpa-scholarship',
-        name: 'JPA Scholarship (Postgraduate)',
-        provider: 'Jabatan Perkhidmatan Awam',
-        levelText: 'Postgraduate',
-        fieldText: 'Engineering, Science',
-        eligibility: [
-            'Citizenship and academic requirements (verify with provider)',
-            'Field of study and institution requirements (verify with provider)'
-        ],
-        deadline: '28 Feb 2027',
-        link: 'https://esilav2.jpa.gov.my/',
-        levels: ['Postgraduate'],
-        fields: ['Engineering', 'Science']
-    }
+  {
+    "id": 1,
+    "name": "Biasiswa Jabatan Perkhidmatan Awam (JPA)",
+    "provider": "Public Service Department (JPA)",
+    "levels": [
+      "Undergraduate"
+    ],
+    "levelText": "Undergraduate / Degree",
+    "fields": [
+      "Any"
+    ],
+    "fieldText": "Various fields, depending on sponsorship programme.",
+    "eligibility": "Malaysian citizens who meet the academic and programme-specific requirements.",
+    "deadline": "Varies by programme and application intake.",
+    "deadlineDate": null,
+    "link": "https://penajaan.jpa.gov.my/index.php/program-pelajar",
+    "bumiputeraOnly": false,
+    "sabahOnly": false,
+    "incomeConsidered": false
+  },
+  {
+    "id": 2,
+    "name": "MARA Education Sponsorship",
+    "provider": "Majlis Amanah Rakyat (MARA)",
+    "levels": [
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "levelText": "Diploma / Undergraduate / Postgraduate",
+    "fields": [
+      "Any"
+    ],
+    "fieldText": "Various approved fields of study.",
+    "eligibility": "Eligible Bumiputera students who meet MARA's academic and sponsorship requirements.",
+    "deadline": "Depends on the sponsorship programme.",
+    "deadlineDate": null,
+    "link": "https://www.mara.gov.my",
+    "bumiputeraOnly": true,
+    "sabahOnly": false,
+    "incomeConsidered": false
+  },
+  {
+    "id": 3,
+    "name": "Bank Negara Malaysia Scholarship (Kijang Scholarship)",
+    "provider": "Bank Negara Malaysia (BNM)",
+    "levels": [
+      "Undergraduate"
+    ],
+    "levelText": "Undergraduate / Degree",
+    "fields": [
+      "Economics",
+      "Accounting",
+      "Finance",
+      "Law",
+      "Data Science"
+    ],
+    "fieldText": "Economics, Accounting, Finance, Law, Data Science and related disciplines.",
+    "eligibility": "Malaysian citizens with excellent academic results, leadership qualities and extracurricular achievements. Specific academic requirements apply.",
+    "deadline": "Annual application period; check the official portal.",
+    "deadlineDate": null,
+    "link": "https://www.bnm.gov.my/scholarships",
+    "bumiputeraOnly": false,
+    "sabahOnly": false,
+    "incomeConsidered": false
+  },
+  {
+    "id": 4,
+    "name": "Biasiswa Kerajaan Negeri Sabah (BKNS)",
+    "provider": "Sabah State Government",
+    "levels": [
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "levelText": "Diploma / Undergraduate / Postgraduate",
+    "fields": [
+      "Any"
+    ],
+    "fieldText": "Various approved fields.",
+    "eligibility": "Malaysian citizens with at least one parent who is a Malaysian citizen originating from and residing in Sabah; additional academic requirements apply.",
+    "deadline": "Varies by application series.",
+    "deadlineDate": null,
+    "link": "https://ptps.sabah.gov.my/",
+    "bumiputeraOnly": false,
+    "sabahOnly": true,
+    "incomeConsidered": false
+  },
+  {
+    "id": 5,
+    "name": "Yayasan Sabah Higher Education Scholarship",
+    "provider": "Yayasan Sabah Group",
+    "levels": [
+      "Certificate",
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate",
+      "Master's",
+      "PhD"
+    ],
+    "levelText": "Certificate / Diploma / Undergraduate / Master's / PhD",
+    "fields": [
+      "Any"
+    ],
+    "fieldText": "Various fields of study.",
+    "eligibility": "Eligible students who fulfil Yayasan Sabah's sponsorship and academic requirements.",
+    "deadline": "Varies by intake.",
+    "deadlineDate": null,
+    "link": "https://ptps.sabah.gov.my/landing/scholarship.php",
+    "bumiputeraOnly": false,
+    "sabahOnly": false,
+    "incomeConsidered": false
+  },
+  {
+    "id": 6,
+    "name": "PETRONAS Education Sponsorship Programme",
+    "provider": "PETRONAS",
+    "levels": [
+      "Undergraduate"
+    ],
+    "levelText": "Undergraduate / Degree",
+    "fields": [
+      "Engineering",
+      "Science",
+      "Technology"
+    ],
+    "fieldText": "Engineering, Science, Technology and other approved disciplines.",
+    "eligibility": "Malaysian students who meet PETRONAS academic, leadership and programme requirements.",
+    "deadline": "Announced during the annual application period.",
+    "deadlineDate": null,
+    "link": "https://www.petronas.com/",
+    "bumiputeraOnly": false,
+    "sabahOnly": false,
+    "incomeConsidered": false
+  },
+  {
+    "id": 7,
+    "name": "Yayasan Khazanah Scholarship",
+    "provider": "Yayasan Khazanah",
+    "levels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "levelText": "Undergraduate / Postgraduate",
+    "fields": [
+      "Any"
+    ],
+    "fieldText": "Various approved disciplines.",
+    "eligibility": "High-achieving students with strong academic performance and leadership potential.",
+    "deadline": "Depends on scholarship programme and intake.",
+    "deadlineDate": null,
+    "link": "https://www.yayasankhazanah.org.my/",
+    "bumiputeraOnly": false,
+    "sabahOnly": false,
+    "incomeConsidered": false
+  },
+  {
+    "id": 8,
+    "name": "Yayasan Tenaga Nasional Scholarship",
+    "provider": "Yayasan Tenaga Nasional (YTN)",
+    "levels": [
+      "Undergraduate"
+    ],
+    "levelText": "Undergraduate / Degree",
+    "fields": [
+      "Engineering",
+      "Technology",
+      "Business"
+    ],
+    "fieldText": "Engineering, Technology, Business and other approved fields.",
+    "eligibility": "Malaysian students who fulfil the academic and sponsorship criteria.",
+    "deadline": "Check the official application announcement.",
+    "deadlineDate": null,
+    "link": "https://www.yayasantnb.com.my/",
+    "bumiputeraOnly": false,
+    "sabahOnly": false,
+    "incomeConsidered": false
+  },
+  {
+    "id": 9,
+    "name": "Yayasan Telekom Malaysia Scholarship",
+    "provider": "Yayasan Telekom Malaysia (YTM)",
+    "levels": [
+      "Undergraduate"
+    ],
+    "levelText": "Undergraduate / Degree",
+    "fields": [
+      "Information Technology",
+      "Engineering",
+      "Business"
+    ],
+    "fieldText": "Information Technology, Engineering, Business and other approved fields.",
+    "eligibility": "Eligible Malaysian students who meet the academic and programme-specific requirements.",
+    "deadline": "Varies by intake.",
+    "deadlineDate": null,
+    "link": "https://www.tm.com.my/",
+    "bumiputeraOnly": false,
+    "sabahOnly": false,
+    "incomeConsidered": false
+  },
+  {
+    "id": 10,
+    "name": "Hong Leong Foundation Scholarship",
+    "provider": "Hong Leong Foundation",
+    "levels": [
+      "Undergraduate"
+    ],
+    "levelText": "Undergraduate / Degree",
+    "fields": [
+      "Any"
+    ],
+    "fieldText": "Various disciplines, subject to the scholarship terms.",
+    "eligibility": "Malaysian students who meet the foundation's academic and financial requirements.",
+    "deadline": "Check the official scholarship announcement.",
+    "deadlineDate": null,
+    "link": "https://www.hongleongcsr.org/index.php/hong-leong-foundation/education/scholarships/undergraduate-scholarship",
+    "bumiputeraOnly": false,
+    "sabahOnly": false,
+    "incomeConsidered": true
+  },
+  {
+    "id": 11,
+    "name": "Maybank Group Scholarship Programme",
+    "provider": "Maybank Foundation",
+    "levels": [
+      "Undergraduate"
+    ],
+    "levelText": "Undergraduate / Degree",
+    "fields": [
+      "Banking",
+      "Finance",
+      "Business"
+    ],
+    "fieldText": "Banking, Finance, Business and future-ready disciplines.",
+    "eligibility": "Malaysian students with strong academic performance, extracurricular involvement and leadership qualities. Specific university and household income criteria apply.",
+    "deadline": "Depends on the annual intake.",
+    "deadlineDate": null,
+    "link": "https://maybankfoundation.com/what-we-do/our-pillars/education/maybank-groups-scholarship-programme/",
+    "bumiputeraOnly": false,
+    "sabahOnly": false,
+    "incomeConsidered": true
+  },
+  {
+    "id": 12,
+    "name": "ASEAN-Maybank Scholarship",
+    "provider": "Maybank Foundation and ASEAN Secretariat",
+    "levels": [
+      "Undergraduate"
+    ],
+    "levelText": "Undergraduate / Degree",
+    "fields": [
+      "Accounting",
+      "Business",
+      "Finance",
+      "Data Science",
+      "Information Technology"
+    ],
+    "fieldText": "Accounting, Business, Finance, Data Science, Information Technology and other approved disciplines.",
+    "eligibility": "ASEAN nationals who meet the academic requirements and are accepted into an eligible ASEAN University Network institution outside their home country.",
+    "deadline": "Annual application period; check the official announcement.",
+    "deadlineDate": null,
+    "link": "https://maybankfoundation.com/what-we-do/our-pillars/education/asean-maybank-scholarship/",
+    "bumiputeraOnly": false,
+    "sabahOnly": false,
+    "incomeConsidered": false
+  },
+  {
+    "id": 13,
+    "name": "CIMB ASEAN Scholarship",
+    "provider": "CIMB Group",
+    "levels": [
+      "Undergraduate"
+    ],
+    "levelText": "Undergraduate / Degree",
+    "fields": [
+      "Business",
+      "Finance",
+      "Technology"
+    ],
+    "fieldText": "Business, Finance, Technology and other approved disciplines.",
+    "eligibility": "Malaysian citizens for local studies; Malaysian and other ASEAN citizens may apply for eligible overseas studies. Academic and selection requirements apply.",
+    "deadline": "Next application period announced by CIMB. The official page currently lists April 2027.",
+    "deadlineDate": "2027-04",
+    "link": "https://www.cimb.com/en/careers/i-am/undergraduate/cimb-asean-scholarship.html",
+    "bumiputeraOnly": false,
+    "sabahOnly": false,
+    "incomeConsidered": false
+  },
+  {
+    "id": 14,
+    "name": "Taylor's University Undergraduate Scholarships",
+    "provider": "Taylor's University",
+    "levels": [
+      "Undergraduate"
+    ],
+    "levelText": "Undergraduate / Degree",
+    "fields": [
+      "Any"
+    ],
+    "fieldText": "Various undergraduate programmes offered by Taylor's University.",
+    "eligibility": "Students who meet the academic requirements and scholarship-specific conditions.",
+    "deadline": "Depends on the university intake and scholarship.",
+    "deadlineDate": null,
+    "link": "https://university.taylors.edu.my/en/study/scholarships-and-financial-aid/undergraduate-scholarships.html",
+    "bumiputeraOnly": false,
+    "sabahOnly": false,
+    "incomeConsidered": false
+  },
+  {
+    "id": 15,
+    "name": "Yayasan Sime Darby Scholarship",
+    "provider": "Yayasan Sime Darby",
+    "levels": [
+      "Undergraduate"
+    ],
+    "levelText": "Undergraduate / Degree",
+    "fields": [
+      "Any",
+      "Business",
+      "Engineering",
+      "Sustainability"
+    ],
+    "fieldText": "Various approved disciplines, including fields relevant to business, engineering and sustainability.",
+    "eligibility": "Malaysian students with good academic performance who meet the scholarship programme requirements.",
+    "deadline": "Check the official scholarship announcement.",
+    "deadlineDate": null,
+    "link": "https://www.yayasansimedarby.com/",
+    "bumiputeraOnly": false,
+    "sabahOnly": false,
+    "incomeConsidered": false
+  }
 ];
 
 const STORAGE_KEY = 'scholarfinder_saved_ids';
@@ -182,7 +468,7 @@ function renderPopularScholarships() {
     const grid = document.getElementById('popular-scholarships-grid');
     grid.innerHTML = '';
 
-    scholarships.forEach((item) => {
+    scholarships.slice(0, 3).forEach((item) => {
         const card = document.createElement('button');
         card.type = 'button';
         card.className = 'card popular-card';
@@ -190,11 +476,11 @@ function renderPopularScholarships() {
 
         const title = document.createElement('h3');
         title.className = 'card-title';
-        title.textContent = item.name.replace(' (Undergraduate)', '').replace(' (Postgraduate)', '');
+        title.textContent = item.name;
 
         const level = document.createElement('p');
         level.className = 'card-text';
-        level.textContent = item.levels[0] || item.levelText;
+        level.textContent = item.levelText;
 
         card.appendChild(title);
         card.appendChild(level);
@@ -225,7 +511,7 @@ function renderSearchResults() {
     const level = document.getElementById('filter-level').value;
     const field = document.getElementById('filter-field').value;
     const provider = document.getElementById('filter-provider').value;
-    const deadlineYear = document.getElementById('filter-deadline').value;
+    const deadlineFilter = document.getElementById('filter-deadline').value;
 
     const filtered = scholarships.filter((item) => {
         const matchesQuery =
@@ -236,9 +522,13 @@ function renderSearchResults() {
             item.levelText.toLowerCase().includes(query);
 
         const matchesLevel = level === '' || item.levels.includes(level);
-        const matchesField = field === '' || item.fields.includes(field) || item.fields.includes('All Fields');
+        const matchesField = field === '' || item.fields.includes(field) || item.fields.includes('Any');
         const matchesProvider = provider === '' || item.provider === provider;
-        const matchesDeadline = deadlineYear === '' || item.deadline.includes(deadlineYear);
+        const matchesDeadline =
+            deadlineFilter === '' ||
+            (deadlineFilter === 'Check official page'
+                ? !item.deadlineDate
+                : Boolean(item.deadlineDate && item.deadlineDate.includes(deadlineFilter)));
 
         return matchesQuery && matchesLevel && matchesField && matchesProvider && matchesDeadline;
     });
@@ -297,7 +587,10 @@ function renderDetailsView(id) {
 
     const eligibilityList = document.getElementById('details-eligibility');
     eligibilityList.innerHTML = '';
-    scholarship.eligibility.forEach((rule) => {
+    const eligibilityItems = Array.isArray(scholarship.eligibility)
+        ? scholarship.eligibility
+        : [scholarship.eligibility];
+    eligibilityItems.forEach((rule) => {
         const li = document.createElement('li');
         li.textContent = rule;
         eligibilityList.appendChild(li);
