@@ -105,10 +105,10 @@
 ### Bug 3 – [Prompt 5]
 - **Problem:** After the matcher prompt, the Home and Scholarships lists stopped rendering.
 - **Cause:** Gemini regenerated main.js and left out previously working functions and the init call.
-- **Prompt/fix that solved it:** A follow-up prompt asked it to restore those functions and pass the matcher profile in the save toggle.
+- **Prompt/fix that solved it:** Iteration 6 prompt: "Revise the codes because there are function issues as well as other." Gemini reviewed main.js, restored renderPopularScholarships(), renderSearchResults(), createScholarshipRow() and the DOMContentLoaded call to initApp(), and fixed toggleSaveScholarship() so it passes lastMatcherProfile to renderMatcherResults().
 
 ## 4. Code Architecture
-- index.html:
-- styles.css:
-- main.js:
-- data/scholarships.json:
+- **index.html:** Single page with 7 views (home, scholarships, details, ai-matcher, saved, provider, login) shown one at a time by hash routing. It holds the sticky navbar with a hamburger menu and saved-count badge, the search and filter bar, the AI matcher form and matches panel with a JSON toggle, the provider and login forms, and the links to styles.css and main.js.
+- **styles.css:** Design tokens as CSS variables (navy #1E3A8A, background #F8FAFC, hero #EFF6FF, accent #DBEAFE, Inter font), Grid and Flexbox layouts, card, button and form styles, and responsive breakpoints at 1024px and 767px.
+- **main.js:** Holds the embedded scholarships array (15 verified entries) and the saved-list state in localStorage. Its main functions are initApp() (event listeners), handleRouteChange() (hash routing), renderSearchResults() with the search and Level, Field, Provider and Deadline filters, renderPopularScholarships(), createScholarshipRow(), renderDetailsView(), toggleSaveScholarship(), renderSavedView(), and the rule-based AI matcher (matchScholarships() scores level, field and state, and renderMatcherResults() displays the top 5 plus the raw JSON). Form validation covers the matcher, provider and login forms.
+- **data/scholarships.json:** Reference copy of the 15 entries. The site does not load this file; it uses the array embedded in main.js.
