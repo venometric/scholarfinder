@@ -19,4 +19,4 @@ A Malaysian scholarship search website with an AI scholarship matcher.
 - `docs/prompt_log.md` – AI prompting and vibe coding log (report Section 4)
 
 ## Live site
-[(add GitHub Pages link after deployment)](https://venometric.github.io/scholarfinder/)
+[(GitHub Pages deployment link)](https://venometric.github.io/scholarfinder/)
