@@ -1,7 +1,7 @@
 # ScholarFinder
 
 A Malaysian scholarship search website with an AI scholarship matcher.
-**Course:** IE12103 E-Commerce (UMS FCI), Semester 1 2026/2027 | **Driver:** Education | **SDG:** 4 Quality Education
+**Course:** IE12103 E-Commerce (UMS FKI), Semester 1 2026/2027 | **Driver:** Education | **SDG:** 4 Quality Education
 
 ## Team
 | Member | Role |
