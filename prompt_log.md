@@ -94,7 +94,7 @@
 - **Problem:** After the matcher prompt, the Home and Scholarships lists stopped rendering.
 - **Cause:** Gemini regenerated main.js and left out previously working functions and the init call.
 - **Prompt/fix that solved it:** Iteration 6 prompt: "Revise the codes because there are function issues as well as other." Gemini reviewed main.js, restored renderPopularScholarships(), renderSearchResults(), createScholarshipRow() and the DOMContentLoaded call to initApp(), and fixed toggleSaveScholarship() so it passes lastMatcherProfile to renderMatcherResults().
-- **Note:** The failure occurred during the first run of the Iteration 5 prompt on 19 December and was diagnosed and fixed by Gemini in Iteration 6 (Figure 3.8). When the same prompt was run again on 20 December, Gemini produced working code (Figure 3.7), so the failure could not be reproduced. This shows that AI-generated code can differ between runs of the same prompt, which is why every output was tested before it was kept.
+- **Note:** Figure 3.7 shows a regeneration of the Iteration 5 prompt on 20 December, which produced working code. The original failure on 19 December, which Gemini diagnosed and fixed in Iteration 6, could not be reproduced. AI-generated code can differ between runs of the same prompt, so every output was tested before it was kept.
 
 ## 4. Code Architecture
 - **index.html:** Single page with 7 views (home, scholarships, details, ai-matcher, saved, provider, login) shown one at a time by hash routing. It holds the sticky navbar with a hamburger menu and saved-count badge, the search and filter bar, the AI matcher form and matches panel with a JSON toggle, the provider and login forms, and the links to styles.css and main.js.
